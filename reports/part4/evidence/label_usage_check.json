@@ -1,0 +1,23 @@
+{
+  "all_passed": true,
+  "formal_biographies": 50,
+  "reviewed_claims": 486,
+  "reviewed_label_counts": {
+    "Y": 195,
+    "S": 179,
+    "U": 74,
+    "N": 38
+  },
+  "four_class_changes": 130,
+  "qualified_status_changes": 57,
+  "CF_fixed_output_label_checks": 472,
+  "CF_protocol_label_hash_matches": true,
+  "label_sha256": "306882943bc291043becf6670c83b4acf48a1e3c6e736cd5e519036a67522e66",
+  "human_confirmation_fields_filled": {
+    "human_confirmed": 0,
+    "human_final_label": 0,
+    "human_note": 0
+  },
+  "label_use": "reviewed_label used by load_labeled for CF calibration and evaluation, not sent as truth to the scoring API",
+  "new_model_or_API_calls": 0
+}

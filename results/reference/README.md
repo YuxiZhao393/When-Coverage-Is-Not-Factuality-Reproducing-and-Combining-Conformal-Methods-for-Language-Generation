@@ -16,7 +16,7 @@ Table and figure numbers below refer to the bundled [English paper](../../paper/
 | [claim_scores.json.gz](claim_scores.json.gz) | Detailed support for Tables 4 and 7 | Raw scores before perturbation/calibration: eight scorers × 486 main claims. |
 | [fixed_predictions.json.gz](fixed_predictions.json.gz) | Illustrative complete outputs | Claim text, label, raw/perturbed score, threshold and retention for the fixed 25-test split at both targets; separate from the 1,000-partition means. |
 | [claim_retention.json.gz](claim_retention.json.gz) | Table 8 and all-claim case analysis | Per-entity test counts and per-claim retention counts over the repeated partitions, for every scorer and target. |
-| [claim_ranking.csv](claim_ranking.csv) | Part 4 report §6.3; supplementary diagnostic | AUROC from unperturbed scores: Y/S vs N/U (486 claims), and Y vs N (233 claims; S/U excluded). |
+| [claim_ranking.csv](claim_ranking.csv) | [Part 4 report §6.3](../../reports/part4/REPORT_zh.md); supplementary diagnostic | AUROC from unperturbed scores: Y/S vs N/U (486 claims), and Y vs N (233 claims; S/U excluded). |
 
 Claim-score arrays and retention-count arrays use each entity’s claim order in `data/combination/responses.json.gz`. Conditional claim retention is `kept[j] / tested`, not `kept[j] / 1000`. Scores have different units across methods and should not be ranked directly against each other.
 

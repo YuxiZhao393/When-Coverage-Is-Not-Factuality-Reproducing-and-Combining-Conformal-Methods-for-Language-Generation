@@ -1,0 +1,37 @@
+{
+  "main_methods": [
+    "mohri_frequency_plus_gpt_4omini_fixed4",
+    "sts_large_qa_t07",
+    "nli_claim_oneway",
+    "jiang_closeness"
+  ],
+  "main_roles": {
+    "mohri_frequency_plus_gpt_4omini_fixed4": "existing scoring baseline",
+    "sts_large_qa_t07": "direct ConU STS + CF fusion",
+    "nli_claim_oneway": "semantic-matching improvement attempt",
+    "jiang_closeness": "borrowed graph-scoring improvement attempt"
+  },
+  "appendix_methods": [
+    "nli_whole",
+    "nli_claim_oneway",
+    "nli_claim_equivalent",
+    "matched_entailment",
+    "cmoa_net_support"
+  ],
+  "note": "One-way NLI repeats in the appendix as a common control.",
+  "ranking": "Within each target/table/metric, rank displayed means; bold best, HTML underline second distinct value. Ties at displayed precision share rank; SD is not ranked.",
+  "directions": "higher except empty_rate lower; raw score scales are not comparable; bad-case claim retention lower, Y-case retention higher",
+  "main_source": "Existing scores and evaluation outputs only; no model/API calls, recalibration or label changes.",
+  "input_sha256": {
+    "sts_fusion_20261206/results/main_comparison.csv": "f02f5b4e876403de5bfe2de32c6d0768b2abc0b1177daf8e0bd878886cc5a778",
+    "sts_fusion_20261206/results/cases.json": "eb56b493f67fe500e5dd5825b69be4e72c7b8e888d66105511b8f31c28bfdfc8",
+    "sts_fusion_20261206/results/ranking.csv": "68eee5e77a5037804fae249856af2ca0a61a5caa6131365ec0f0d7f76cba0184",
+    "sts_fusion_20261206/results/repeated_summary.csv": "a7a98bf9b56a085166e75e7295be9b73fd86804ce00f0742de4147ae830f0c2f",
+    "sts_fusion_20261206/results/fixed_predictions.json": "90e2fed074ef7f5573e3c3a8e68c2752872c788a9a925a58c37cd4ea0b0f9126",
+    "scorer_extensions_20261126/results/repeated_summary.csv": "b2a0929a0b798260609e20c3f9c6c892234bc5f09a1d81d38385e453e643af47",
+    "scorer_extensions_20261126/results/ranking.csv": "7f0366c58b7132b463bdaacfeb6956a192b24815c898510f956d4b091471156b",
+    "final_report_20261206/data/cases.json": "80b66e144cd43eb42624ce85032e5362340b6d7282777eef86d27b8020dd8123",
+    "final_report_20261206/data/fixed_predictions.json": "fbcf1d06349c3b3e115919e1fb92f2629622cf7ad6e44e48f773bfa9bc73ad0c",
+    "final_report_20261206/data/ranking.csv": "83b70d57b17139379b7490516606f63f706ec735b2d737540520f082d431fc9e"
+  }
+}
