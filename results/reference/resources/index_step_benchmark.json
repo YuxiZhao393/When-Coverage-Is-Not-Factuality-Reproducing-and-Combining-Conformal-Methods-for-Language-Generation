@@ -1,0 +1,75 @@
+{
+  "all_passed": true,
+  "results": {
+    "P1_ConU_unique_text_support_preparation": {
+      "workload": {
+        "questions": 3000,
+        "candidates": 10,
+        "variants": 7
+      },
+      "samples": [
+        {
+          "wall_seconds": 0.16287672705948353,
+          "process_CPU_seconds": 0.16288516299999944
+        },
+        {
+          "wall_seconds": 0.16379165090620518,
+          "process_CPU_seconds": 0.16373729000000026
+        },
+        {
+          "wall_seconds": 0.16282289661467075,
+          "process_CPU_seconds": 0.16282950799999973
+        }
+      ],
+      "median_seconds": 0.16287672705948353,
+      "minimum_seconds": 0.16282289661467075,
+      "maximum_seconds": 0.16379165090620518,
+      "process_CPU_seconds_median": 0.16288516299999944
+    },
+    "P4_shared_pair_index_preparation": {
+      "workload": {
+        "NLI_pairs": 41150,
+        "formal_biographies": 50
+      },
+      "samples": [
+        {
+          "wall_seconds": 0.015230230987071991,
+          "process_CPU_seconds": 0.015237534999999802
+        },
+        {
+          "wall_seconds": 0.014488663524389267,
+          "process_CPU_seconds": 0.014493844999999617
+        },
+        {
+          "wall_seconds": 0.013177648186683655,
+          "process_CPU_seconds": 0.013180653000000042
+        }
+      ],
+      "median_seconds": 0.014488663524389267,
+      "minimum_seconds": 0.013177648186683655,
+      "maximum_seconds": 0.015230230987071991,
+      "process_CPU_seconds_median": 0.014493844999999617
+    }
+  },
+  "source_sha256": {
+    "part1_part3_report_20261113/audit_and_experiments.py": "e8f9001968a42e6262410b5c0e464984cd7f0c085a60d1ea674fa528744eb100",
+    "conu_paper/repro_v2/datasets/B_safe_boundary_cache.jsonl": "97ec89b2c84a945567a19531583b0760ca8be3f96aa31cff6b71ba591e387fde",
+    "conu_paper/repro_v2/scores/stsb_qa/B_safe_boundary_cache.jsonl": "b71b48e0c51ca1882f138e90908d2fb51318b76c6cdbcf5e95ec012367e9ab2e",
+    "conu_paper/repro_v2/scores/stsb_answer/B_safe_boundary_cache.jsonl": "625ac917295ca474766aa10c6d42b97d7e1df39403be0c27563d73155001b6b1",
+    "conu_paper/repro_v2/scores/nli_qa/B_safe_boundary_cache.jsonl": "c1f96163997d56af7e7da6490932625e0f51940fe1e0b4fe771880103fd35d25",
+    "conu_paper/repro_v2/scores/nli_answer/B_safe_boundary_cache.jsonl": "1b76f6e20b2333c91d8662c06fd8175b21dfc8819419aebf129763d41347eb54",
+    "part1_part3_report_20261113/protocol.json": "62c810beeb6b0976597a6274d97030bfb6ff8607829dd5999a17a687a77f2a08",
+    "part4_20261123/scorer_extensions_20261126/results/nli_pairs.json": "5acc7e855d594f003b28cd1327c274115b186d89b88fab5786d0000e83f154c1",
+    "part4_20261123/sts_fusion_20261206/data/locations.json": "88c9695fa4b4e094e27d4e1b5c9e8d10fda5066d7b7d1ff618c5fc937cef89a1",
+    "part4_20261123/data/split.json": "b4007cd9b0f5540a795a2576edb96b023c45cb863a84fcff71b75b1db745636f"
+  },
+  "environment": {
+    "host": "cpu1-107",
+    "cpu_model": "Intel(R) Xeon(R) Platinum 8358P CPU @ 2.60GHz",
+    "job_id": "14380253",
+    "allocated_CPUs": "1",
+    "ru_maxrss_KiB": 176072
+  },
+  "new_model_calls": 0,
+  "new_LLM_API_calls": 0
+}

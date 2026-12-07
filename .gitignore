@@ -1,0 +1,45 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+outputs/
+cache/
+models/
+.env
+.env.*
+!.env.example
+*.log
+*.aux
+*.bbl
+*.blg
+*.out
+*.xdv
+.DS_Store
+
+# Local research and interview materials (keep on disk, exclude from publication).
+/data/manifest.json
+/data/source_manifest.json
+/docs/CODE_INTERVIEW_zh.md
+/docs/FILE_GUIDE_zh.md
+/scripts/trace_example.py
+/validation/
+
+# The public paper directory contains the final paper PDF only.
+/paper/*
+!/paper/paper.pdf
+
+# Publish only the two final report PDFs; keep sources and evidence locally.
+/reports/*
+!/reports/part1_part3/
+!/reports/part4/
+/reports/part1_part3/*
+!/reports/part1_part3/REPORT_zh.pdf
+/reports/part4/*
+!/reports/part4/REPORT_zh.pdf
+
+# Detailed saved claim scores are local; reproduction regenerates them in outputs/.
+/results/reference/claim_scores.json.gz
+.ruff_cache/

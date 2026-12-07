@@ -1,0 +1,16 @@
+{
+  "confidence": {
+    "n": 50,
+    "seconds": 108.758091988042,
+    "prompt_tokens": 29428,
+    "completion_tokens": 7851,
+    "total_tokens": 37279
+  },
+  "support": {
+    "n": 200,
+    "seconds": 330.11740163341165,
+    "prompt_tokens": 80510,
+    "completion_tokens": 19188,
+    "total_tokens": 99698
+  }
+}

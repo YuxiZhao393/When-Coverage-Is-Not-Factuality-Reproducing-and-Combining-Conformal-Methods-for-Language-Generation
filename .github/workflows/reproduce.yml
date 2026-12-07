@@ -1,0 +1,27 @@
+name: CPU scientific reproduction
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pip install -e .
+      - run: conformal-study reproduce --experiment all --output outputs/reproduction
+      - run: conformal-study plot --output outputs/reproduction
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recomputed-results
+          path: |
+            outputs/reproduction/run.json
+            outputs/reproduction/TABLES.md
+            outputs/reproduction/figures

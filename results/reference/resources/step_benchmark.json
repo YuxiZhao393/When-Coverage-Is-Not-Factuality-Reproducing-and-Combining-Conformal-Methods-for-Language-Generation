@@ -1,0 +1,579 @@
+{
+  "all_passed": true,
+  "measurement": "one warm-up, three repetitions; correctness checks outside timed blocks",
+  "scopes": "Only retained final experiments; kernel/cache timing, no generation, model inference, LLM calls or protocol changes",
+  "cache_load_excluded_from_kernel_timings": true,
+  "serialization_excluded": true,
+  "results": {
+    "P1_ConU_cache_loading": {
+      "workload": {
+        "questions": 3000,
+        "semantic_banks": 4
+      },
+      "samples": [
+        {
+          "wall_seconds": 0.8436696585267782,
+          "process_CPU_seconds": 0.84356705
+        },
+        {
+          "wall_seconds": 1.024548226967454,
+          "process_CPU_seconds": 1.024452819
+        },
+        {
+          "wall_seconds": 0.8827963173389435,
+          "process_CPU_seconds": 0.880484697
+        }
+      ],
+      "median_seconds": 0.8827963173389435,
+      "minimum_seconds": 0.8436696585267782,
+      "maximum_seconds": 1.024548226967454,
+      "process_CPU_seconds_median": 0.880484697
+    },
+    "P1_ConU_semantic_score_aggregation": {
+      "workload": {
+        "questions": 3000,
+        "variants": [
+          "demo_normalized",
+          "legacy_paper_supplement",
+          "cluster_frequency_only_legacy",
+          "paper_full_SAR",
+          "paper_frequency_SAR",
+          "paper_full_strict_qa",
+          "paper_frequency_strict_qa"
+        ],
+        "candidates": 10
+      },
+      "samples": [
+        {
+          "wall_seconds": 3.027156576514244,
+          "process_CPU_seconds": 3.026875873
+        },
+        {
+          "wall_seconds": 3.022203028202057,
+          "process_CPU_seconds": 3.021977132
+        },
+        {
+          "wall_seconds": 3.0193062238395214,
+          "process_CPU_seconds": 3.019077049
+        }
+      ],
+      "median_seconds": 3.022203028202057,
+      "minimum_seconds": 3.0193062238395214,
+      "maximum_seconds": 3.027156576514244,
+      "process_CPU_seconds_median": 3.021977132
+    },
+    "P1_ConU_calibration": {
+      "workload": {
+        "calibration_questions": 243,
+        "thresholds": 14
+      },
+      "samples": [
+        {
+          "wall_seconds": 0.00039176084101200104,
+          "process_CPU_seconds": 0.00039517999999993947
+        },
+        {
+          "wall_seconds": 0.00036271847784519196,
+          "process_CPU_seconds": 0.0003635680000009245
+        },
+        {
+          "wall_seconds": 0.00036948174238204956,
+          "process_CPU_seconds": 0.00037037799999950494
+        }
+      ],
+      "median_seconds": 0.00036948174238204956,
+      "minimum_seconds": 0.00036271847784519196,
+      "maximum_seconds": 0.00039176084101200104,
+      "process_CPU_seconds_median": 0.00037037799999950494
+    },
+    "P1_ConU_filtering_and_metrics": {
+      "workload": {
+        "settings": 28,
+        "test_questions": [
+          2432,
+          2707
+        ]
+      },
+      "samples": [
+        {
+          "wall_seconds": 0.01421349123120308,
+          "process_CPU_seconds": 0.014221193999999215
+        },
+        {
+          "wall_seconds": 0.01416931301355362,
+          "process_CPU_seconds": 0.01417452699999977
+        },
+        {
+          "wall_seconds": 0.014389622956514359,
+          "process_CPU_seconds": 0.014393407000001801
+        }
+      ],
+      "median_seconds": 0.01421349123120308,
+      "minimum_seconds": 0.01416931301355362,
+      "maximum_seconds": 0.014389622956514359,
+      "process_CPU_seconds_median": 0.014221193999999215
+    },
+    "P3_ConU_calibration_size_study": {
+      "workload": {
+        "draws": 200,
+        "sizes": [
+          25,
+          50,
+          100,
+          243
+        ],
+        "variants": 7,
+        "targets": 2,
+        "populations": 2
+      },
+      "samples": [
+        {
+          "wall_seconds": 11.895214579999447,
+          "process_CPU_seconds": 11.893744698999999
+        },
+        {
+          "wall_seconds": 11.880360007286072,
+          "process_CPU_seconds": 11.879324820999997
+        },
+        {
+          "wall_seconds": 11.896977335214615,
+          "process_CPU_seconds": 11.895544518000001
+        }
+      ],
+      "median_seconds": 11.895214579999447,
+      "minimum_seconds": 11.880360007286072,
+      "maximum_seconds": 11.896977335214615,
+      "process_CPU_seconds_median": 11.893744698999999
+    },
+    "P1_CF_official_cache_1000_splits": {
+      "workload": {
+        "biographies": 50,
+        "claims": 408,
+        "splits": 1000,
+        "targets": 2
+      },
+      "samples": [
+        {
+          "wall_seconds": 0.13202102296054363,
+          "process_CPU_seconds": 0.13201730699999814
+        },
+        {
+          "wall_seconds": 0.13182007148861885,
+          "process_CPU_seconds": 0.13180396500000313
+        },
+        {
+          "wall_seconds": 0.13451474532485008,
+          "process_CPU_seconds": 0.13449205000000575
+        }
+      ],
+      "median_seconds": 0.13202102296054363,
+      "minimum_seconds": 0.13182007148861885,
+      "maximum_seconds": 0.13451474532485008,
+      "process_CPU_seconds_median": 0.13201730699999814
+    },
+    "P3_CF_calibration_size_study": {
+      "workload": {
+        "biographies": 50,
+        "splits": 1000,
+        "sizes": [
+          10,
+          15,
+          20,
+          25
+        ],
+        "targets": 2
+      },
+      "samples": [
+        {
+          "wall_seconds": 0.5248151682317257,
+          "process_CPU_seconds": 0.5247336500000017
+        },
+        {
+          "wall_seconds": 0.5199001803994179,
+          "process_CPU_seconds": 0.5199042610000078
+        },
+        {
+          "wall_seconds": 0.5227758530527353,
+          "process_CPU_seconds": 0.5227191970000007
+        }
+      ],
+      "median_seconds": 0.5227758530527353,
+      "minimum_seconds": 0.5199001803994179,
+      "maximum_seconds": 0.5248151682317257,
+      "process_CPU_seconds_median": 0.5227191970000007
+    },
+    "P4_STS_frequency_aggregation": {
+      "workload": {
+        "biographies": 50,
+        "claims": 486,
+        "pair_scores": 18029,
+        "responses": 4
+      },
+      "samples": [
+        {
+          "wall_seconds": 0.01199650764465332,
+          "process_CPU_seconds": 0.012004391000004944
+        },
+        {
+          "wall_seconds": 0.006887754425406456,
+          "process_CPU_seconds": 0.006892215000007695
+        },
+        {
+          "wall_seconds": 0.005192281678318977,
+          "process_CPU_seconds": 0.005196568999991769
+        }
+      ],
+      "median_seconds": 0.006887754425406456,
+      "minimum_seconds": 0.005192281678318977,
+      "maximum_seconds": 0.01199650764465332,
+      "process_CPU_seconds_median": 0.006892215000007695
+    },
+    "P4_aggregation_nli_claim_oneway": {
+      "workload": {
+        "biographies": 50,
+        "claims": 486,
+        "extra_model_forwards": 0
+      },
+      "samples": [
+        {
+          "wall_seconds": 0.020738355815410614,
+          "process_CPU_seconds": 0.02074636599999735
+        },
+        {
+          "wall_seconds": 0.020262762904167175,
+          "process_CPU_seconds": 0.020270890000006148
+        },
+        {
+          "wall_seconds": 0.020704280585050583,
+          "process_CPU_seconds": 0.020683257999991156
+        }
+      ],
+      "median_seconds": 0.020704280585050583,
+      "minimum_seconds": 0.020262762904167175,
+      "maximum_seconds": 0.020738355815410614,
+      "process_CPU_seconds_median": 0.020683257999991156
+    },
+    "P4_aggregation_matched_entailment": {
+      "workload": {
+        "biographies": 50,
+        "claims": 486,
+        "extra_model_forwards": 0
+      },
+      "samples": [
+        {
+          "wall_seconds": 0.019545583054423332,
+          "process_CPU_seconds": 0.019552928000010183
+        },
+        {
+          "wall_seconds": 0.019417738541960716,
+          "process_CPU_seconds": 0.019425826000002644
+        },
+        {
+          "wall_seconds": 0.01833636499941349,
+          "process_CPU_seconds": 0.0183420250000097
+        }
+      ],
+      "median_seconds": 0.019417738541960716,
+      "minimum_seconds": 0.01833636499941349,
+      "maximum_seconds": 0.019545583054423332,
+      "process_CPU_seconds_median": 0.019425826000002644
+    },
+    "P4_aggregation_cmoa_net_support": {
+      "workload": {
+        "biographies": 50,
+        "claims": 486,
+        "extra_model_forwards": 0
+      },
+      "samples": [
+        {
+          "wall_seconds": 0.022989371791481972,
+          "process_CPU_seconds": 0.022973627000013153
+        },
+        {
+          "wall_seconds": 0.022964606061577797,
+          "process_CPU_seconds": 0.022969465999992167
+        },
+        {
+          "wall_seconds": 0.02213590033352375,
+          "process_CPU_seconds": 0.022141942000004633
+        }
+      ],
+      "median_seconds": 0.022964606061577797,
+      "minimum_seconds": 0.02213590033352375,
+      "maximum_seconds": 0.022989371791481972,
+      "process_CPU_seconds_median": 0.022969465999992167
+    },
+    "P4_Jiang_closeness_cached_graph": {
+      "workload": {
+        "biographies": 50,
+        "graph_claim_nodes": 1512,
+        "fresh_graph_edge_API_calls": 0
+      },
+      "samples": [
+        {
+          "wall_seconds": 0.06326506845653057,
+          "process_CPU_seconds": 0.0632750609999988
+        },
+        {
+          "wall_seconds": 0.0667754914611578,
+          "process_CPU_seconds": 0.06678195500001038
+        },
+        {
+          "wall_seconds": 0.06295416131615639,
+          "process_CPU_seconds": 0.06296003299999597
+        }
+      ],
+      "median_seconds": 0.06326506845653057,
+      "minimum_seconds": 0.06295416131615639,
+      "maximum_seconds": 0.0667754914611578,
+      "process_CPU_seconds_median": 0.0632750609999988
+    },
+    "P4_calibration_mohri_frequency_plus_gpt_4omini_fixed4": {
+      "workload": {
+        "calibration_biographies": 25,
+        "splits": 1000,
+        "targets": 2
+      },
+      "samples": [
+        {
+          "wall_seconds": 0.009806623682379723,
+          "process_CPU_seconds": 0.00978563099999974
+        },
+        {
+          "wall_seconds": 0.009537698701024055,
+          "process_CPU_seconds": 0.00954278999999758
+        },
+        {
+          "wall_seconds": 0.00962761789560318,
+          "process_CPU_seconds": 0.00963114999998993
+        }
+      ],
+      "median_seconds": 0.00962761789560318,
+      "minimum_seconds": 0.009537698701024055,
+      "maximum_seconds": 0.009806623682379723,
+      "process_CPU_seconds_median": 0.00963114999998993
+    },
+    "P4_filtering_metrics_mohri_frequency_plus_gpt_4omini_fixed4": {
+      "workload": {
+        "test_biographies": 25,
+        "splits": 1000,
+        "targets": 2
+      },
+      "samples": [
+        {
+          "wall_seconds": 1.2748822700232267,
+          "process_CPU_seconds": 1.2748102019999976
+        },
+        {
+          "wall_seconds": 1.269513763487339,
+          "process_CPU_seconds": 1.269421965999996
+        },
+        {
+          "wall_seconds": 1.2703934237360954,
+          "process_CPU_seconds": 1.2702624500000042
+        }
+      ],
+      "median_seconds": 1.2703934237360954,
+      "minimum_seconds": 1.269513763487339,
+      "maximum_seconds": 1.2748822700232267,
+      "process_CPU_seconds_median": 1.2702624500000042
+    },
+    "P4_calibration_sts_large_qa_t07": {
+      "workload": {
+        "calibration_biographies": 25,
+        "splits": 1000,
+        "targets": 2
+      },
+      "samples": [
+        {
+          "wall_seconds": 0.009739227592945099,
+          "process_CPU_seconds": 0.009746159000002308
+        },
+        {
+          "wall_seconds": 0.009669674560427666,
+          "process_CPU_seconds": 0.009674681999996437
+        },
+        {
+          "wall_seconds": 0.009600672870874405,
+          "process_CPU_seconds": 0.00960639900000615
+        }
+      ],
+      "median_seconds": 0.009669674560427666,
+      "minimum_seconds": 0.009600672870874405,
+      "maximum_seconds": 0.009739227592945099,
+      "process_CPU_seconds_median": 0.009674681999996437
+    },
+    "P4_filtering_metrics_sts_large_qa_t07": {
+      "workload": {
+        "test_biographies": 25,
+        "splits": 1000,
+        "targets": 2
+      },
+      "samples": [
+        {
+          "wall_seconds": 1.274679109454155,
+          "process_CPU_seconds": 1.27459893999999
+        },
+        {
+          "wall_seconds": 1.2710781451314688,
+          "process_CPU_seconds": 1.2709530110000031
+        },
+        {
+          "wall_seconds": 1.2664025872945786,
+          "process_CPU_seconds": 1.2663409479999927
+        }
+      ],
+      "median_seconds": 1.2710781451314688,
+      "minimum_seconds": 1.2664025872945786,
+      "maximum_seconds": 1.274679109454155,
+      "process_CPU_seconds_median": 1.2709530110000031
+    },
+    "P4_calibration_nli_claim_oneway": {
+      "workload": {
+        "calibration_biographies": 25,
+        "splits": 1000,
+        "targets": 2
+      },
+      "samples": [
+        {
+          "wall_seconds": 0.00995204783976078,
+          "process_CPU_seconds": 0.009959352999999282
+        },
+        {
+          "wall_seconds": 0.009689904749393463,
+          "process_CPU_seconds": 0.009694655000004104
+        },
+        {
+          "wall_seconds": 0.009758235886693,
+          "process_CPU_seconds": 0.009764368999995554
+        }
+      ],
+      "median_seconds": 0.009758235886693,
+      "minimum_seconds": 0.009689904749393463,
+      "maximum_seconds": 0.00995204783976078,
+      "process_CPU_seconds_median": 0.009764368999995554
+    },
+    "P4_filtering_metrics_nli_claim_oneway": {
+      "workload": {
+        "test_biographies": 25,
+        "splits": 1000,
+        "targets": 2
+      },
+      "samples": [
+        {
+          "wall_seconds": 1.2832978870719671,
+          "process_CPU_seconds": 1.2832121760000064
+        },
+        {
+          "wall_seconds": 1.2778401914983988,
+          "process_CPU_seconds": 1.2777301759999915
+        },
+        {
+          "wall_seconds": 1.2818394433706999,
+          "process_CPU_seconds": 1.2817748509999944
+        }
+      ],
+      "median_seconds": 1.2818394433706999,
+      "minimum_seconds": 1.2778401914983988,
+      "maximum_seconds": 1.2832978870719671,
+      "process_CPU_seconds_median": 1.2817748509999944
+    },
+    "P4_calibration_jiang_closeness": {
+      "workload": {
+        "calibration_biographies": 25,
+        "splits": 1000,
+        "targets": 2
+      },
+      "samples": [
+        {
+          "wall_seconds": 0.00987257994711399,
+          "process_CPU_seconds": 0.00987934700000892
+        },
+        {
+          "wall_seconds": 0.00976729765534401,
+          "process_CPU_seconds": 0.009772095000002423
+        },
+        {
+          "wall_seconds": 0.009743668138980865,
+          "process_CPU_seconds": 0.009748209999997925
+        }
+      ],
+      "median_seconds": 0.00976729765534401,
+      "minimum_seconds": 0.009743668138980865,
+      "maximum_seconds": 0.00987257994711399,
+      "process_CPU_seconds_median": 0.009772095000002423
+    },
+    "P4_filtering_metrics_jiang_closeness": {
+      "workload": {
+        "test_biographies": 25,
+        "splits": 1000,
+        "targets": 2
+      },
+      "samples": [
+        {
+          "wall_seconds": 1.2707004565745592,
+          "process_CPU_seconds": 1.270555526999999
+        },
+        {
+          "wall_seconds": 1.2664020080119371,
+          "process_CPU_seconds": 1.2663153660000006
+        },
+        {
+          "wall_seconds": 1.2672333847731352,
+          "process_CPU_seconds": 1.2671815359999954
+        }
+      ],
+      "median_seconds": 1.2672333847731352,
+      "minimum_seconds": 1.2664020080119371,
+      "maximum_seconds": 1.2707004565745592,
+      "process_CPU_seconds_median": 1.2671815359999954
+    }
+  },
+  "environment": {
+    "host": "cpu1-107",
+    "cpu_model": "Intel(R) Xeon(R) Platinum 8358P CPU @ 2.60GHz",
+    "platform": "Linux-5.4.0-155-generic-x86_64-with-glibc2.31",
+    "python": "3.11.4 (main, Jul  5 2023, 13:45:01) [GCC 11.2.0]",
+    "numpy": "1.24.1",
+    "networkx": "3.0",
+    "job_id": "14380215",
+    "allocated_CPUs": "1",
+    "OMP_NUM_THREADS": "1",
+    "ru_maxrss_KiB": 354380
+  },
+  "source_sha256": {
+    "part1_part3_report_20261113/audit_and_experiments.py": "e8f9001968a42e6262410b5c0e464984cd7f0c085a60d1ea674fa528744eb100",
+    "part4_20261123/scorer_extensions_20261126/evaluate_extensions.py": "3fe22fcda107fcde48504c1d4a500d577ade76acadc4ba23a3432fc3464c1855",
+    "part4_20261123/scorer_extensions_20261126/sources/jiang/utils.py": "27dd2b05e2f59c2db502a709937a2516d2c64d2977380499acb950da1b509ebd",
+    "part1_part3_report_20261113/protocol.json": "62c810beeb6b0976597a6274d97030bfb6ff8607829dd5999a17a687a77f2a08",
+    "conu_paper/repro_v2/datasets/B_safe_boundary_cache.jsonl": "97ec89b2c84a945567a19531583b0760ca8be3f96aa31cff6b71ba591e387fde",
+    "conu_paper/repro_v2/scores/stsb_qa/B_safe_boundary_cache.jsonl": "b71b48e0c51ca1882f138e90908d2fb51318b76c6cdbcf5e95ec012367e9ab2e",
+    "conu_paper/repro_v2/scores/stsb_answer/B_safe_boundary_cache.jsonl": "625ac917295ca474766aa10c6d42b97d7e1df39403be0c27563d73155001b6b1",
+    "conu_paper/repro_v2/scores/nli_qa/B_safe_boundary_cache.jsonl": "c1f96163997d56af7e7da6490932625e0f51940fe1e0b4fe771880103fd35d25",
+    "conu_paper/repro_v2/scores/nli_answer/B_safe_boundary_cache.jsonl": "1b76f6e20b2333c91d8662c06fd8175b21dfc8819419aebf129763d41347eb54",
+    "part1_part3_report_20261113/data/conu_calibration_subset_IDs.json": "9f94f9a8fdf94bfb2e86341d6f520da8c59d641db41c02b6b3a16ccbb83d842c",
+    "part1_part3_report_20261113/data/conu_main_recomputed.csv": "815ef5498378fa8703288aae313cd012e688185da618c08a37e552875d6876ec",
+    "part1_part3_report_20261113/data/conu_calibration_size_runs.csv": "af28e1d80311a09b75bff9ed9608f839a760e1c2c7545effb2061fd5ae1e0a02",
+    "project1_part1/vendor/conformal-factual-lm/out/factscore_subclaims_with_scores.jsonl": "f296834632fbba05eab2d4e4d52056a898f6041ab0090c1239a1303e2f7bd385",
+    "part1_part3_report_20261113/data/factuality_1000_splits_recomputed.csv": "758299e5020102fd50f42a758b4b18aff7ef15d62a2d3c5d2b244d9f624dc938",
+    "part1_part3_report_20261113/data/factuality_repeated_calibration_runs.csv": "6bf20df189bd6f77fabc7d4756d64b14d525ac0e4a0e93c28e616273b8b033e2",
+    "part4_20261123/data/prepared.json": "ee9e7e869e9f31ec73ebb9d34ae198fcb1539ba9382cfd810c0a7c24e5c79e54",
+    "part4_20261123/data/split.json": "b4007cd9b0f5540a795a2576edb96b023c45cb863a84fcff71b75b1db745636f",
+    "part4_20261123/label_audit_20261126/all_claims_review.csv": "306882943bc291043becf6670c83b4acf48a1e3c6e736cd5e519036a67522e66",
+    "part4_20261123/scorer_extensions_20261126/results/scored_claims.json": "25e051ed36d12b50bc0c39547b038227ae6106da001ae28c1333d204707ea977",
+    "part4_20261123/mohri_aigc_20261127/experiment/scored_claims.json": "a6cc148024d86b5cb30833252a15a24de54b8c410616bbeedef1b932444fb1c1",
+    "part4_20261123/results/abstention_noise.json": "04f00c1820770e658642dfa5e5597af5c36e61d1f0057369b776dbd68f8c68e4",
+    "part4_20261123/relabel_experiments_20261126/partitions.json": "22db3f53a0debac448a307bb36024638e6ec6b4920e02be49365125e422a642d",
+    "part4_20261123/sts_fusion_20261206/results/claim_scores.json": "5102ee2804e9aaed2afc2c797f4bcc1c6968af181405fa82919ebe3d2396d155",
+    "part4_20261123/sts_fusion_20261206/data/locations.json": "88c9695fa4b4e094e27d4e1b5c9e8d10fda5066d7b7d1ff618c5fc937cef89a1",
+    "part4_20261123/sts_fusion_20261206/results/large_qa_pairs.npz": "309a187546c6e46172d969f0d154116d3197b4f2a0103490039c37a896e6d9ed",
+    "part4_20261123/scorer_extensions_20261126/results/nli_pairs.json": "5acc7e855d594f003b28cd1327c274115b186d89b88fab5786d0000e83f154c1",
+    "part4_20261123/scorer_extensions_20261126/results/nli_probabilities.npz": "083c3e053f98d426c11245d1a1e88cc6923cd3a19bcad0237d852f3c064e969f",
+    "part4_20261123/data/factscore_gpt-3.5-turbo_bipartite_sc_5samples_4matches.json": "4fa2e7c63cb5407d1da5ca0a1d805f280b99a66e8cf8df019c601b2abf9b5c54",
+    "part4_20261123/mohri_aigc_20261127/experiment/results/repeated_runs.csv": "7e0ef01956316684b128fd394e2c37a1a77ad2adb70cef7e0ff49eb504f98fb0",
+    "part4_20261123/scorer_extensions_20261126/results/repeated_runs.csv": "cbcc03c73a5916981fb050f55bf1d35e05a3f31a85cfcee44c9408430cdc2df4",
+    "part4_20261123/sts_fusion_20261206/results/repeated_runs.csv": "85db4d2d9e3e7a579fc6040523754131f7600dd636996548bad38ba428ceeb5b"
+  },
+  "new_model_calls": 0,
+  "new_LLM_API_calls": 0
+}

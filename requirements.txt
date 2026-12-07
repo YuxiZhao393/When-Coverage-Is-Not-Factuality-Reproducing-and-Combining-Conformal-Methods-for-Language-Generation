@@ -1,0 +1,14 @@
+# Clean Python 3.11 environment used for release verification.
+# Editable install with no version control (conformal-generation-study==1.0.0)
+contourpy==1.3.3
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+networkx==3.6.1
+numpy==1.26.4
+packaging==26.4
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+tzdata==2026.6

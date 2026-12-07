@@ -1,0 +1,364 @@
+{
+  "rows": [
+    {
+      "target": 0.8,
+      "method": "mohri_frequency_plus_gpt_4omini_fixed4",
+      "cost": {
+        "scoring_seconds": 438.87549362145364,
+        "scoring_boundary": "sum of final successful HTTP request durations",
+        "API_tokens": 136977,
+        "resource": "remote gpt-4o-mini",
+        "scope": "50 formal biographies; 250 requests",
+        "marker": "",
+        "calibration_filtering_components_seconds": {
+          "r_score": 0.0002896152436733246,
+          "calibration": 0.00962761789560318,
+          "filtering_metrics": 1.2703934237360954
+        },
+        "calibration_filtering_seconds": 1.280310656875372,
+        "calibration_filtering_scope": "both targets together; 1000 splits x 2 = 2000 evaluations",
+        "calibration_filtering_is_sum_of_separate_medians": true
+      },
+      "quality": {
+        "all_correct_rate_mean": 0.8086,
+        "all_correct_rate_sd": 0.1068375133286724,
+        "retention_micro_mean": 0.4687136680223436,
+        "retention_micro_sd": 0.12529966158170175,
+        "empty_rate_mean": 0.22452,
+        "empty_rate_sd": 0.07930863420498085,
+        "nonempty_all_correct_joint_mean": 0.58408,
+        "nonempty_all_correct_joint_sd": 0.07908987804269778,
+        "nonempty_all_correct_conditional_mean": 0.7603131833837481,
+        "nonempty_all_correct_conditional_sd": 0.12070386312436986,
+        "retained_Y_per_answer_mean": 2.47336,
+        "retained_Y_per_answer_sd": 0.5104716365202788,
+        "Y_retention_mean": 0.6325268138650093,
+        "Y_retention_sd": 0.1020789997683644,
+        "acceptable_retention_mean": 0.5768394828752079,
+        "acceptable_retention_sd": 0.1384542652827736,
+        "retained_claim_precision_mean": 0.9532988435640929,
+        "retained_claim_precision_sd": 0.02354875543901957,
+        "threshold_mean": 4.142439380686501,
+        "threshold_sd": 0.5488933314792567
+      }
+    },
+    {
+      "target": 0.8,
+      "method": "sts_large_qa_t07",
+      "cost": {
+        "scoring_seconds": 926.6649097390473,
+        "scoring_boundary": "recorded primary STS process including loading and parity checks",
+        "API_tokens": 0,
+        "resource": "8 allocated CPUs",
+        "scope": "19709 pairs; 50 formal + 5 dev biographies",
+        "marker": "",
+        "calibration_filtering_components_seconds": {
+          "r_score": 0.0002923831343650818,
+          "calibration": 0.009669674560427666,
+          "filtering_metrics": 1.2710781451314688
+        },
+        "calibration_filtering_seconds": 1.2810402028262615,
+        "calibration_filtering_scope": "both targets together; 1000 splits x 2 = 2000 evaluations",
+        "calibration_filtering_is_sum_of_separate_medians": true
+      },
+      "quality": {
+        "all_correct_rate_mean": 0.80736,
+        "all_correct_rate_sd": 0.10680279601788165,
+        "retention_micro_mean": 0.2788668804820445,
+        "retention_micro_sd": 0.07884191720919433,
+        "empty_rate_mean": 0.17928,
+        "empty_rate_sd": 0.0782150829392848,
+        "nonempty_all_correct_joint_mean": 0.62808,
+        "nonempty_all_correct_joint_sd": 0.0800319855977516,
+        "nonempty_all_correct_conditional_mean": 0.7717978270081349,
+        "nonempty_all_correct_conditional_sd": 0.11627177684809235,
+        "retained_Y_per_answer_mean": 1.25528,
+        "retained_Y_per_answer_sd": 0.3859599547708113,
+        "Y_retention_mean": 0.32171719003879584,
+        "Y_retention_sd": 0.09279633693462402,
+        "acceptable_retention_mean": 0.3328367420963648,
+        "acceptable_retention_sd": 0.08528801060945004,
+        "retained_claim_precision_mean": 0.9243527139890625,
+        "retained_claim_precision_sd": 0.029696645032201388,
+        "threshold_mean": 0.9984970147871934,
+        "threshold_sd": 0.019301752778508326
+      }
+    },
+    {
+      "target": 0.8,
+      "method": "nli_claim_oneway",
+      "cost": {
+        "scoring_seconds": 823.0,
+        "scoring_boundary": "shared NLI probability step for main and selected appendix methods",
+        "API_tokens": 0,
+        "resource": "16 allocated CPUs on four nodes",
+        "scope": "41150 pairs; 50 formal + 5 dev biographies",
+        "marker": "*",
+        "calibration_filtering_components_seconds": {
+          "r_score": 0.0002834834158420563,
+          "calibration": 0.009758235886693,
+          "filtering_metrics": 1.2818394433706999
+        },
+        "calibration_filtering_seconds": 1.291881162673235,
+        "calibration_filtering_scope": "both targets together; 1000 splits x 2 = 2000 evaluations",
+        "calibration_filtering_is_sum_of_separate_medians": true
+      },
+      "quality": {
+        "all_correct_rate_mean": 0.8118,
+        "all_correct_rate_sd": 0.10487973951035423,
+        "retention_micro_mean": 0.2655513353220309,
+        "retention_micro_sd": 0.08260512847325124,
+        "empty_rate_mean": 0.15036,
+        "empty_rate_sd": 0.07630001370964551,
+        "nonempty_all_correct_joint_mean": 0.66144,
+        "nonempty_all_correct_joint_sd": 0.0694633108306216,
+        "nonempty_all_correct_conditional_mean": 0.7852311690448317,
+        "nonempty_all_correct_conditional_sd": 0.10878388709818738,
+        "retained_Y_per_answer_mean": 1.51912,
+        "retained_Y_per_answer_sd": 0.33577607295811174,
+        "Y_retention_mean": 0.39329267579275123,
+        "Y_retention_sd": 0.09478604267838214,
+        "acceptable_retention_mean": 0.31048997320141375,
+        "acceptable_retention_sd": 0.09162963511248622,
+        "retained_claim_precision_mean": 0.9037373960281988,
+        "retained_claim_precision_sd": 0.04170752117102492,
+        "threshold_mean": 0.5883148158580053,
+        "threshold_sd": 0.18236332061578173
+      }
+    },
+    {
+      "target": 0.8,
+      "method": "jiang_closeness",
+      "cost": {
+        "scoring_seconds": 0.06326506845653057,
+        "scoring_boundary": "closeness computation on existing support graphs; excludes historical edge scoring",
+        "API_tokens": 0,
+        "resource": "1 CPU; cached support edges",
+        "scope": "50 graphs; 1512 graph claim nodes",
+        "marker": "†",
+        "without_graph_cache_estimate": {
+          "LLM_requests": 7760,
+          "API_tokens": 1628072,
+          "middle_scenario_seconds": 8360.063265068457,
+          "middle_scenario_assumptions": {
+            "edge_seconds": 1,
+            "semantic_union_seconds": 4
+          },
+          "measured": false
+        },
+        "calibration_filtering_components_seconds": {
+          "r_score": 0.00028333067893981934,
+          "calibration": 0.00976729765534401,
+          "filtering_metrics": 1.2672333847731352
+        },
+        "calibration_filtering_seconds": 1.277284013107419,
+        "calibration_filtering_scope": "both targets together; 1000 splits x 2 = 2000 evaluations",
+        "calibration_filtering_is_sum_of_separate_medians": true
+      },
+      "quality": {
+        "all_correct_rate_mean": 0.8058,
+        "all_correct_rate_sd": 0.10641091712452855,
+        "retention_micro_mean": 0.5582381113846602,
+        "retention_micro_sd": 0.09633491830220302,
+        "empty_rate_mean": 0.18896,
+        "empty_rate_sd": 0.1207240352733982,
+        "nonempty_all_correct_joint_mean": 0.61684,
+        "nonempty_all_correct_joint_sd": 0.0862592317091629,
+        "nonempty_all_correct_conditional_mean": 0.7714096895802108,
+        "nonempty_all_correct_conditional_sd": 0.11202443787983145,
+        "retained_Y_per_answer_mean": 2.73332,
+        "retained_Y_per_answer_sd": 0.45477268585062997,
+        "Y_retention_mean": 0.7009359836084237,
+        "Y_retention_sd": 0.08821526587573932,
+        "acceptable_retention_mean": 0.6929039231575496,
+        "acceptable_retention_sd": 0.1024598934214323,
+        "retained_claim_precision_mean": 0.9578247950319427,
+        "retained_claim_precision_sd": 0.02017403886964041,
+        "threshold_mean": 0.5164650852373769,
+        "threshold_sd": 0.01469097676064069
+      }
+    },
+    {
+      "target": 0.9,
+      "method": "mohri_frequency_plus_gpt_4omini_fixed4",
+      "cost": {
+        "scoring_seconds": 438.87549362145364,
+        "scoring_boundary": "sum of final successful HTTP request durations",
+        "API_tokens": 136977,
+        "resource": "remote gpt-4o-mini",
+        "scope": "50 formal biographies; 250 requests",
+        "marker": "",
+        "calibration_filtering_components_seconds": {
+          "r_score": 0.0002896152436733246,
+          "calibration": 0.00962761789560318,
+          "filtering_metrics": 1.2703934237360954
+        },
+        "calibration_filtering_seconds": 1.280310656875372,
+        "calibration_filtering_scope": "both targets together; 1000 splits x 2 = 2000 evaluations",
+        "calibration_filtering_is_sum_of_separate_medians": true
+      },
+      "quality": {
+        "all_correct_rate_mean": 0.92228,
+        "all_correct_rate_sd": 0.074567834633721,
+        "retention_micro_mean": 0.17345968731367054,
+        "retention_micro_sd": 0.11084223549090022,
+        "empty_rate_mean": 0.45688,
+        "empty_rate_sd": 0.17822129061486575,
+        "nonempty_all_correct_joint_mean": 0.46540000000000004,
+        "nonempty_all_correct_joint_sd": 0.12184615909615898,
+        "nonempty_all_correct_conditional_mean": 0.8819952507119942,
+        "nonempty_all_correct_conditional_sd": 0.09491469119482933,
+        "retained_Y_per_answer_mean": 1.2518,
+        "retained_Y_per_answer_sd": 0.5863689867213209,
+        "Y_retention_mean": 0.31788971621753626,
+        "Y_retention_sd": 0.13822223619727592,
+        "acceptable_retention_mean": 0.21219789715932497,
+        "acceptable_retention_sd": 0.12951114157529325,
+        "retained_claim_precision_mean": 0.9566622184620637,
+        "retained_claim_precision_sd": 0.029478238566072474,
+        "threshold_mean": 4.873069081482842,
+        "threshold_sd": 0.17219495619251696
+      }
+    },
+    {
+      "target": 0.9,
+      "method": "sts_large_qa_t07",
+      "cost": {
+        "scoring_seconds": 926.6649097390473,
+        "scoring_boundary": "recorded primary STS process including loading and parity checks",
+        "API_tokens": 0,
+        "resource": "8 allocated CPUs",
+        "scope": "19709 pairs; 50 formal + 5 dev biographies",
+        "marker": "",
+        "calibration_filtering_components_seconds": {
+          "r_score": 0.0002923831343650818,
+          "calibration": 0.009669674560427666,
+          "filtering_metrics": 1.2710781451314688
+        },
+        "calibration_filtering_seconds": 1.2810402028262615,
+        "calibration_filtering_scope": "both targets together; 1000 splits x 2 = 2000 evaluations",
+        "calibration_filtering_is_sum_of_separate_medians": true
+      },
+      "quality": {
+        "all_correct_rate_mean": 0.92244,
+        "all_correct_rate_sd": 0.07326263586449652,
+        "retention_micro_mean": 0.10301857347595254,
+        "retention_micro_sd": 0.06679552290879118,
+        "empty_rate_mean": 0.4542,
+        "empty_rate_sd": 0.16867842900742352,
+        "nonempty_all_correct_joint_mean": 0.46824,
+        "nonempty_all_correct_joint_sd": 0.1088041393548092,
+        "nonempty_all_correct_conditional_mean": 0.881578112887098,
+        "nonempty_all_correct_conditional_sd": 0.09170390349807372,
+        "retained_Y_per_answer_mean": 0.47264,
+        "retained_Y_per_answer_sd": 0.2746438778849069,
+        "Y_retention_mean": 0.12071998301291076,
+        "Y_retention_sd": 0.06745442686887244,
+        "acceptable_retention_mean": 0.12211118387302741,
+        "acceptable_retention_sd": 0.07505630753610218,
+        "retained_claim_precision_mean": 0.9294114243991948,
+        "retained_claim_precision_sd": 0.046545990669331114,
+        "threshold_mean": 1.0002667164296546,
+        "threshold_sd": 0.00010330047119959913
+      }
+    },
+    {
+      "target": 0.9,
+      "method": "nli_claim_oneway",
+      "cost": {
+        "scoring_seconds": 823.0,
+        "scoring_boundary": "shared NLI probability step for main and selected appendix methods",
+        "API_tokens": 0,
+        "resource": "16 allocated CPUs on four nodes",
+        "scope": "41150 pairs; 50 formal + 5 dev biographies",
+        "marker": "*",
+        "calibration_filtering_components_seconds": {
+          "r_score": 0.0002834834158420563,
+          "calibration": 0.009758235886693,
+          "filtering_metrics": 1.2818394433706999
+        },
+        "calibration_filtering_seconds": 1.291881162673235,
+        "calibration_filtering_scope": "both targets together; 1000 splits x 2 = 2000 evaluations",
+        "calibration_filtering_is_sum_of_separate_medians": true
+      },
+      "quality": {
+        "all_correct_rate_mean": 0.92416,
+        "all_correct_rate_sd": 0.06909898023175934,
+        "retention_micro_mean": 0.13706986450529646,
+        "retention_micro_sd": 0.049712630549815354,
+        "empty_rate_mean": 0.32932,
+        "empty_rate_sd": 0.15094874336384229,
+        "nonempty_all_correct_joint_mean": 0.59484,
+        "nonempty_all_correct_joint_sd": 0.11241535309561418,
+        "nonempty_all_correct_conditional_mean": 0.9002906570367235,
+        "nonempty_all_correct_conditional_sd": 0.08487648447227894,
+        "retained_Y_per_answer_mean": 0.8794,
+        "retained_Y_per_answer_sd": 0.27919166890863345,
+        "Y_retention_mean": 0.22617372083003054,
+        "Y_retention_sd": 0.0694298242557186,
+        "acceptable_retention_mean": 0.16460805971861775,
+        "acceptable_retention_sd": 0.053408124592233285,
+        "retained_claim_precision_mean": 0.9387821324590536,
+        "retained_claim_precision_sd": 0.04627176795518582,
+        "threshold_mean": 0.8074031525587718,
+        "threshold_sd": 0.10854330317967407
+      }
+    },
+    {
+      "target": 0.9,
+      "method": "jiang_closeness",
+      "cost": {
+        "scoring_seconds": 0.06326506845653057,
+        "scoring_boundary": "closeness computation on existing support graphs; excludes historical edge scoring",
+        "API_tokens": 0,
+        "resource": "1 CPU; cached support edges",
+        "scope": "50 graphs; 1512 graph claim nodes",
+        "marker": "†",
+        "without_graph_cache_estimate": {
+          "LLM_requests": 7760,
+          "API_tokens": 1628072,
+          "middle_scenario_seconds": 8360.063265068457,
+          "middle_scenario_assumptions": {
+            "edge_seconds": 1,
+            "semantic_union_seconds": 4
+          },
+          "measured": false
+        },
+        "calibration_filtering_components_seconds": {
+          "r_score": 0.00028333067893981934,
+          "calibration": 0.00976729765534401,
+          "filtering_metrics": 1.2672333847731352
+        },
+        "calibration_filtering_seconds": 1.277284013107419,
+        "calibration_filtering_scope": "both targets together; 1000 splits x 2 = 2000 evaluations",
+        "calibration_filtering_is_sum_of_separate_medians": true
+      },
+      "quality": {
+        "all_correct_rate_mean": 0.9244,
+        "all_correct_rate_sd": 0.07296275463250797,
+        "retention_micro_mean": 0.2646312124703192,
+        "retention_micro_sd": 0.15878671977504977,
+        "empty_rate_mean": 0.6124,
+        "empty_rate_sd": 0.21533557395239972,
+        "nonempty_all_correct_joint_mean": 0.312,
+        "nonempty_all_correct_joint_sd": 0.1507751078034207,
+        "nonempty_all_correct_conditional_mean": 0.8513345667602054,
+        "nonempty_all_correct_conditional_sd": 0.10214543295597776,
+        "retained_Y_per_answer_mean": 1.389,
+        "retained_Y_per_answer_sd": 0.8241591097829583,
+        "Y_retention_mean": 0.3569164898488443,
+        "Y_retention_sd": 0.20634694694279548,
+        "acceptable_retention_mean": 0.3320060440050932,
+        "acceptable_retention_sd": 0.19376537594726634,
+        "retained_claim_precision_mean": 0.974933241483065,
+        "retained_claim_precision_sd": 0.019129174534165475,
+        "threshold_mean": 0.5419364802071724,
+        "threshold_sd": 0.007841249124305097
+      }
+    }
+  ],
+  "scoring_shared_between_targets": true,
+  "cost_columns_ranked": false,
+  "scoring_costs_have_distinct_hardware_and_service_boundaries": true,
+  "calibration_filtering_total_covers_both_targets": true
+}

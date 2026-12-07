@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "targets": [
+    0.8,
+    0.9
+  ],
+  "conu_variants": [
+    "demo_normalized",
+    "legacy_paper_supplement",
+    "cluster_frequency_only_legacy",
+    "paper_full_SAR",
+    "paper_frequency_SAR",
+    "paper_full_strict_qa",
+    "paper_frequency_strict_qa"
+  ],
+  "conu_calibration_sizes": [
+    25,
+    50,
+    100,
+    243
+  ],
+  "cf_calibration_sizes": [
+    10,
+    15,
+    20,
+    25
+  ],
+  "main_methods": [
+    "mohri_frequency_plus_gpt_4omini_fixed4",
+    "sts_large_qa_t07",
+    "nli_claim_oneway",
+    "jiang_closeness"
+  ],
+  "ablation_methods": [
+    "nli_whole",
+    "nli_claim_oneway",
+    "nli_claim_equivalent",
+    "matched_entailment",
+    "cmoa_net_support"
+  ],
+  "label_policy": [
+    "Y",
+    "S"
+  ],
+  "protocol": "Frozen partitions and noise; no test-selected parameters; graph retains all five response nodes."
+}

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this study and the credited upstream methods."
+title: "When Coverage Is Not Factuality: Reproducing and Combining Conformal Methods for Language Generation"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Zhao
+    given-names: Yuxi
+  - family-names: Zheng
+    given-names: Yangyixuan
+  - family-names: Song
+    given-names: Yifei
+repository-code: "https://github.com/YuxiZhao393/When-Coverage-Is-Not-Factuality-Reproducing-and-Combining-Conformal-Methods-for-Language-Generation"
+license: MIT

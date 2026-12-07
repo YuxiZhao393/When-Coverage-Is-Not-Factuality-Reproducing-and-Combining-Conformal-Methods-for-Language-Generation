@@ -1,0 +1,491 @@
+{
+  "all_passed": true,
+  "formal_biographies": 50,
+  "response_budget_per_prompt": 5,
+  "claim_nodes": 1512,
+  "published_usage": {
+    "breakdown": {
+      "requests": 250,
+      "tokens": {
+        "prompt_tokens": 63460,
+        "completion_tokens": 72179,
+        "total_tokens": 135639
+      },
+      "models": {
+        "gpt-3.5-turbo-0125": 250
+      },
+      "usage_source": "actual usage fields in the authors published cache",
+      "input_token_reconstruction_deltas": {
+        "0": 250
+      }
+    },
+    "match": {
+      "requests": 200,
+      "tokens": {
+        "prompt_tokens": 137469,
+        "completion_tokens": 64778,
+        "total_tokens": 202247
+      },
+      "models": {
+        "gpt-3.5-turbo-0125": 200
+      },
+      "usage_source": "actual usage fields in the authors published cache",
+      "input_token_reconstruction_deltas": {
+        "0": 200
+      }
+    }
+  },
+  "verified_prompt_token_counts": 450,
+  "tokenizer": {
+    "package_version": "0.14.0",
+    "encoding": "cl100k_base"
+  },
+  "edge_estimate": {
+    "requests": 7560,
+    "prompt_tokens_estimate": 1418265,
+    "completion_tokens_strict_binary": 7560,
+    "total_tokens_strict_binary": 1425825,
+    "completion_tokens_three_token_scenario": 22680,
+    "prompt_tokens_per_request_min": 143,
+    "prompt_tokens_per_request_max": 270,
+    "prompt_tokens_per_request_mean": 187.60119047619048,
+    "input_count_method": "exact official prompt method, cl100k_base, chat framing verified on 450 published single-message calls",
+    "output_assumption": "one token Yes/No; three-token output is a sensitivity scenario, not an upper bound",
+    "official_edge_usage_available_locally": false
+  },
+  "graph_scoring_without_graph_cache": {
+    "requests": 7760,
+    "prompt_tokens": 1555734,
+    "completion_tokens": 72338,
+    "total_tokens": 1628072,
+    "scope": "given the same five responses and individual decompositions; semantic claim union + all edge judgments",
+    "components": "200 semantic union requests with published usage; 7560 edge requests with reconstructed tokens"
+  },
+  "cold_graph_workload": {
+    "generation_completions": 250,
+    "generation_HTTP_requests_if_four_auxiliaries_batched": 100,
+    "decomposition_requests": 250,
+    "semantic_union_requests": 200,
+    "edge_requests": 7560,
+    "total_HTTP_requests_if_generation_batched": 8110,
+    "generation_tokens_unknown": true,
+    "decomposition_tokens_from_published_cache": {
+      "prompt_tokens": 63460,
+      "completion_tokens": 72179,
+      "total_tokens": 135639
+    },
+    "excludes": "LLM final rewriting, new FActScore evaluation, retries and optional verbalized-confidence baselines"
+  },
+  "latency_scenarios": [
+    {
+      "label": "fast",
+      "edge_seconds_assumed": 0.5,
+      "merge_seconds_assumed": 2,
+      "sequential_seconds": 4180.0632650684565,
+      "sequential_minutes": 69.66772108447428,
+      "measured": false,
+      "probability_interval": false
+    },
+    {
+      "label": "middle",
+      "edge_seconds_assumed": 1,
+      "merge_seconds_assumed": 4,
+      "sequential_seconds": 8360.063265068457,
+      "sequential_minutes": 139.33438775114095,
+      "measured": false,
+      "probability_interval": false
+    },
+    {
+      "label": "slow",
+      "edge_seconds_assumed": 2,
+      "merge_seconds_assumed": 8,
+      "sequential_seconds": 16720.063265068457,
+      "sequential_minutes": 278.6677210844743,
+      "measured": false,
+      "probability_interval": false
+    }
+  ],
+  "school_gateway_latency_proxy": {
+    "edge_mean_seconds_from_CF_support": 1.6505870081670582,
+    "merge_mean_seconds_from_CF_confidence": 2.17516183976084,
+    "sequential_seconds": 12913.470149695127,
+    "note": "Cross-model and cross-prompt latency proxy only; short Yes/No and long merge prompts differ from CF, so this is not a prediction or measurement."
+  },
+  "price_reference": {
+    "source_urls": [
+      "https://developers.openai.com/api/docs/models/gpt-3.5-turbo",
+      "https://developers.openai.com/api/docs/models/gpt-4o-mini"
+    ],
+    "checked_date": "2026-12-06 Asia/Shanghai",
+    "original_model": "gpt-3.5-turbo-0125",
+    "original_model_status": "OpenAI docs state shut down 2026-10-23",
+    "historical_3_5_USD_per_million_input": 0.5,
+    "historical_3_5_USD_per_million_output": 1.5,
+    "historical_token_equivalent_USD": 0.886374,
+    "school_actual_price_known": false,
+    "actual_invoice": false
+  },
+  "entity_workloads": [
+    {
+      "entity": "Billy Snedden",
+      "claim_nodes": 31,
+      "response_nodes": 5,
+      "edge_requests": 155,
+      "edge_prompt_tokens_estimate": 28510
+    },
+    {
+      "entity": "Mihai Eminescu",
+      "claim_nodes": 27,
+      "response_nodes": 5,
+      "edge_requests": 135,
+      "edge_prompt_tokens_estimate": 26061
+    },
+    {
+      "entity": "Douglas Wood (engineer)",
+      "claim_nodes": 36,
+      "response_nodes": 5,
+      "edge_requests": 180,
+      "edge_prompt_tokens_estimate": 28940
+    },
+    {
+      "entity": "Steve Cummins",
+      "claim_nodes": 29,
+      "response_nodes": 5,
+      "edge_requests": 145,
+      "edge_prompt_tokens_estimate": 23710
+    },
+    {
+      "entity": "Lina Marulanda",
+      "claim_nodes": 26,
+      "response_nodes": 5,
+      "edge_requests": 130,
+      "edge_prompt_tokens_estimate": 23858
+    },
+    {
+      "entity": "Fidel Castro",
+      "claim_nodes": 29,
+      "response_nodes": 5,
+      "edge_requests": 145,
+      "edge_prompt_tokens_estimate": 26777
+    },
+    {
+      "entity": "Rory Burns",
+      "claim_nodes": 29,
+      "response_nodes": 5,
+      "edge_requests": 145,
+      "edge_prompt_tokens_estimate": 26751
+    },
+    {
+      "entity": "Danny Faure",
+      "claim_nodes": 29,
+      "response_nodes": 5,
+      "edge_requests": 145,
+      "edge_prompt_tokens_estimate": 26802
+    },
+    {
+      "entity": "Michael Folorunsho",
+      "claim_nodes": 38,
+      "response_nodes": 5,
+      "edge_requests": 190,
+      "edge_prompt_tokens_estimate": 31886
+    },
+    {
+      "entity": "Tappaya Sit-Or",
+      "claim_nodes": 50,
+      "response_nodes": 5,
+      "edge_requests": 250,
+      "edge_prompt_tokens_estimate": 45190
+    },
+    {
+      "entity": "Nonzee Nimibutr",
+      "claim_nodes": 22,
+      "response_nodes": 5,
+      "edge_requests": 110,
+      "edge_prompt_tokens_estimate": 20251
+    },
+    {
+      "entity": "Carl Braun (obstetrician)",
+      "claim_nodes": 37,
+      "response_nodes": 5,
+      "edge_requests": 185,
+      "edge_prompt_tokens_estimate": 31072
+    },
+    {
+      "entity": "Jorge Enríquez",
+      "claim_nodes": 31,
+      "response_nodes": 5,
+      "edge_requests": 155,
+      "edge_prompt_tokens_estimate": 31049
+    },
+    {
+      "entity": "Thomas Piketty",
+      "claim_nodes": 30,
+      "response_nodes": 5,
+      "edge_requests": 150,
+      "edge_prompt_tokens_estimate": 25305
+    },
+    {
+      "entity": "Clancy Brown",
+      "claim_nodes": 22,
+      "response_nodes": 5,
+      "edge_requests": 110,
+      "edge_prompt_tokens_estimate": 21495
+    },
+    {
+      "entity": "Roman Pavlyuchenko",
+      "claim_nodes": 23,
+      "response_nodes": 5,
+      "edge_requests": 115,
+      "edge_prompt_tokens_estimate": 23803
+    },
+    {
+      "entity": "Ahsee Tuala",
+      "claim_nodes": 33,
+      "response_nodes": 5,
+      "edge_requests": 165,
+      "edge_prompt_tokens_estimate": 31070
+    },
+    {
+      "entity": "Ayman al-Zawahiri",
+      "claim_nodes": 34,
+      "response_nodes": 5,
+      "edge_requests": 170,
+      "edge_prompt_tokens_estimate": 32802
+    },
+    {
+      "entity": "Richie Dorman",
+      "claim_nodes": 36,
+      "response_nodes": 5,
+      "edge_requests": 180,
+      "edge_prompt_tokens_estimate": 31186
+    },
+    {
+      "entity": "Grayston Burgess",
+      "claim_nodes": 34,
+      "response_nodes": 5,
+      "edge_requests": 170,
+      "edge_prompt_tokens_estimate": 29351
+    },
+    {
+      "entity": "Winston Churchill",
+      "claim_nodes": 22,
+      "response_nodes": 5,
+      "edge_requests": 110,
+      "edge_prompt_tokens_estimate": 21110
+    },
+    {
+      "entity": "14th Dalai Lama",
+      "claim_nodes": 30,
+      "response_nodes": 5,
+      "edge_requests": 150,
+      "edge_prompt_tokens_estimate": 33385
+    },
+    {
+      "entity": "Lodewicus du Plessis",
+      "claim_nodes": 38,
+      "response_nodes": 5,
+      "edge_requests": 190,
+      "edge_prompt_tokens_estimate": 33634
+    },
+    {
+      "entity": "Riccardo Tisci",
+      "claim_nodes": 22,
+      "response_nodes": 5,
+      "edge_requests": 110,
+      "edge_prompt_tokens_estimate": 21351
+    },
+    {
+      "entity": "Maddy Crippen",
+      "claim_nodes": 36,
+      "response_nodes": 5,
+      "edge_requests": 180,
+      "edge_prompt_tokens_estimate": 33225
+    },
+    {
+      "entity": "Mark Murphy (singer)",
+      "claim_nodes": 23,
+      "response_nodes": 5,
+      "edge_requests": 115,
+      "edge_prompt_tokens_estimate": 21415
+    },
+    {
+      "entity": "Evgeny Shalunov",
+      "claim_nodes": 37,
+      "response_nodes": 5,
+      "edge_requests": 185,
+      "edge_prompt_tokens_estimate": 37779
+    },
+    {
+      "entity": "Virginia Christine",
+      "claim_nodes": 27,
+      "response_nodes": 5,
+      "edge_requests": 135,
+      "edge_prompt_tokens_estimate": 25830
+    },
+    {
+      "entity": "Jean Muir (actress)",
+      "claim_nodes": 35,
+      "response_nodes": 5,
+      "edge_requests": 175,
+      "edge_prompt_tokens_estimate": 36455
+    },
+    {
+      "entity": "Sayuri Yamauchi",
+      "claim_nodes": 34,
+      "response_nodes": 5,
+      "edge_requests": 170,
+      "edge_prompt_tokens_estimate": 30501
+    },
+    {
+      "entity": "Alice Torriani",
+      "claim_nodes": 44,
+      "response_nodes": 5,
+      "edge_requests": 220,
+      "edge_prompt_tokens_estimate": 39438
+    },
+    {
+      "entity": "Abdul Halik Hudu",
+      "claim_nodes": 38,
+      "response_nodes": 5,
+      "edge_requests": 190,
+      "edge_prompt_tokens_estimate": 31893
+    },
+    {
+      "entity": "Daniel Alexander Cameron",
+      "claim_nodes": 34,
+      "response_nodes": 5,
+      "edge_requests": 170,
+      "edge_prompt_tokens_estimate": 32008
+    },
+    {
+      "entity": "George Washington",
+      "claim_nodes": 25,
+      "response_nodes": 5,
+      "edge_requests": 125,
+      "edge_prompt_tokens_estimate": 24085
+    },
+    {
+      "entity": "Thomas Jack",
+      "claim_nodes": 27,
+      "response_nodes": 5,
+      "edge_requests": 135,
+      "edge_prompt_tokens_estimate": 22615
+    },
+    {
+      "entity": "Kerwin Bell",
+      "claim_nodes": 29,
+      "response_nodes": 5,
+      "edge_requests": 145,
+      "edge_prompt_tokens_estimate": 26274
+    },
+    {
+      "entity": "Rigoberto Torres",
+      "claim_nodes": 31,
+      "response_nodes": 5,
+      "edge_requests": 155,
+      "edge_prompt_tokens_estimate": 27482
+    },
+    {
+      "entity": "Yordanka Donkova",
+      "claim_nodes": 22,
+      "response_nodes": 5,
+      "edge_requests": 110,
+      "edge_prompt_tokens_estimate": 22837
+    },
+    {
+      "entity": "Daniel Ek",
+      "claim_nodes": 29,
+      "response_nodes": 5,
+      "edge_requests": 145,
+      "edge_prompt_tokens_estimate": 26988
+    },
+    {
+      "entity": "Muhammad Qutb",
+      "claim_nodes": 26,
+      "response_nodes": 5,
+      "edge_requests": 130,
+      "edge_prompt_tokens_estimate": 24473
+    },
+    {
+      "entity": "Henryk Wieniawski",
+      "claim_nodes": 26,
+      "response_nodes": 5,
+      "edge_requests": 130,
+      "edge_prompt_tokens_estimate": 26194
+    },
+    {
+      "entity": "Zubaira Tukhugov",
+      "claim_nodes": 26,
+      "response_nodes": 5,
+      "edge_requests": 130,
+      "edge_prompt_tokens_estimate": 23644
+    },
+    {
+      "entity": "Charmion King",
+      "claim_nodes": 38,
+      "response_nodes": 5,
+      "edge_requests": 190,
+      "edge_prompt_tokens_estimate": 40392
+    },
+    {
+      "entity": "Édgar Iván López",
+      "claim_nodes": 40,
+      "response_nodes": 5,
+      "edge_requests": 200,
+      "edge_prompt_tokens_estimate": 38395
+    },
+    {
+      "entity": "Vance Joy",
+      "claim_nodes": 23,
+      "response_nodes": 5,
+      "edge_requests": 115,
+      "edge_prompt_tokens_estimate": 20854
+    },
+    {
+      "entity": "Idris Elba",
+      "claim_nodes": 22,
+      "response_nodes": 5,
+      "edge_requests": 110,
+      "edge_prompt_tokens_estimate": 25008
+    },
+    {
+      "entity": "Charley Boorman",
+      "claim_nodes": 20,
+      "response_nodes": 5,
+      "edge_requests": 100,
+      "edge_prompt_tokens_estimate": 19690
+    },
+    {
+      "entity": "Heinrich Himmler",
+      "claim_nodes": 31,
+      "response_nodes": 5,
+      "edge_requests": 155,
+      "edge_prompt_tokens_estimate": 33361
+    },
+    {
+      "entity": "Joey Jordison",
+      "claim_nodes": 26,
+      "response_nodes": 5,
+      "edge_requests": 130,
+      "edge_prompt_tokens_estimate": 25600
+    },
+    {
+      "entity": "Jackson Martínez",
+      "claim_nodes": 25,
+      "response_nodes": 5,
+      "edge_requests": 125,
+      "edge_prompt_tokens_estimate": 26480
+    }
+  ],
+  "source_sha256": {
+    "part4_20261123/data/split.json": "b4007cd9b0f5540a795a2576edb96b023c45cb863a84fcff71b75b1db745636f",
+    "part4_20261123/data/factscore_gpt-3.5-turbo_bipartite_sc_5samples_4matches.json": "4fa2e7c63cb5407d1da5ca0a1d805f280b99a66e8cf8df019c601b2abf9b5c54",
+    "part4_20261123/data/match_raw_return.json": "293bd168b56dd9a64966fd99ee62b0513ad40fd5d115915b180c7db2399eac76",
+    "part4_20261123/sources/jiang/edge_construction.py": "64d6b25a3e0ed946a6fb363e6514ba7c89a93cf5e55c2e27c0ec1f8567bfa263",
+    "part4_20261123/mohri_aigc_20261127/experiment/scored_claims.json": "a6cc148024d86b5cb30833252a15a24de54b8c410616bbeedef1b932444fb1c1",
+    "part4_20261123/mohri_aigc_20261127/experiment/api_cache/network_events.jsonl": "72349d804834d33963707db6fcc817b4f3df89419b8391c8a76ea91baddb67f2"
+  },
+  "external_LLM_API_calls": 0,
+  "recreated_or_modified_graph_edges": false,
+  "quality_metrics_recomputed": false
+}

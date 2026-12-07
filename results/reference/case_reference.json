@@ -1,0 +1,732 @@
+{
+  "jorge": {
+    "entity": "Jorge Enríquez",
+    "text": "Jorge Enríquez was born on January 8, 1991, in Guadalajara, Mexico",
+    "label": "N",
+    "fixed_scope": "calibration",
+    "methods": {
+      "mohri_frequency_plus_gpt_4omini_fixed4": {
+        "raw_score": 4.9,
+        "retention": {
+          "0.8": {
+            "tested": 505,
+            "kept": 505,
+            "kept_rate": 1.0
+          },
+          "0.9": {
+            "tested": 505,
+            "kept": 361,
+            "kept_rate": 0.7148514851485148
+          }
+        }
+      },
+      "sts_large_qa_t07": {
+        "raw_score": 1.0,
+        "retention": {
+          "0.8": {
+            "tested": 505,
+            "kept": 505,
+            "kept_rate": 1.0
+          },
+          "0.9": {
+            "tested": 505,
+            "kept": 505,
+            "kept_rate": 1.0
+          }
+        },
+        "maxima": [
+          0.968161940574646,
+          0.9673575162887573,
+          0.968161940574646,
+          0.968161940574646
+        ],
+        "votes": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "best_auxiliary_claims": [
+          "Jorge Enríquez was born on January 8, 1991, in Guadalajara, Mexico",
+          "Jorge Enríquez was born on January 8, 1991, in Guadalajara, Mexico.",
+          "Jorge Enríquez was born on January 8, 1991, in Guadalajara, Mexico",
+          "Jorge Enríquez was born on January 8, 1991, in Guadalajara, Mexico"
+        ]
+      },
+      "nli_claim_oneway": {
+        "raw_score": 1.0,
+        "retention": {
+          "0.8": {
+            "tested": 505,
+            "kept": 505,
+            "kept_rate": 1.0
+          },
+          "0.9": {
+            "tested": 505,
+            "kept": 505,
+            "kept_rate": 1.0
+          }
+        }
+      },
+      "jiang_closeness": {
+        "raw_score": 0.5384615384615384,
+        "retention": {
+          "0.8": {
+            "tested": 505,
+            "kept": 505,
+            "kept_rate": 1.0
+          },
+          "0.9": {
+            "tested": 505,
+            "kept": 241,
+            "kept_rate": 0.4772277227722772
+          }
+        }
+      }
+    }
+  },
+  "donkova": {
+    "entity": "Yordanka Donkova",
+    "text": "Yordanka Donkova was born on September 28, 1961, in Stara Zagora, Bulgaria",
+    "label": "N",
+    "fixed_scope": "calibration",
+    "methods": {
+      "mohri_frequency_plus_gpt_4omini_fixed4": {
+        "raw_score": 0.9,
+        "retention": {
+          "0.8": {
+            "tested": 475,
+            "kept": 0,
+            "kept_rate": 0.0
+          },
+          "0.9": {
+            "tested": 475,
+            "kept": 0,
+            "kept_rate": 0.0
+          }
+        }
+      },
+      "sts_large_qa_t07": {
+        "raw_score": 0.5,
+        "retention": {
+          "0.8": {
+            "tested": 475,
+            "kept": 0,
+            "kept_rate": 0.0
+          },
+          "0.9": {
+            "tested": 475,
+            "kept": 0,
+            "kept_rate": 0.0
+          }
+        },
+        "maxima": [
+          0.6849318742752075,
+          0.6664324402809143,
+          0.7755914330482483,
+          0.9686647653579712
+        ],
+        "votes": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "best_auxiliary_claims": [
+          "Yordanka Donkova was born on January 28, 1961, in Stara Zagora, Bulgaria",
+          "Yordanka Donkova was born on November 28, 1961, in Stara Zagora, Bulgaria",
+          "Yordanka Donkova was born on September 28, 1961",
+          "Yordanka Donkova was born on September 28, 1961, in Stara Zagora, Bulgaria"
+        ]
+      },
+      "nli_claim_oneway": {
+        "raw_score": 0.25,
+        "retention": {
+          "0.8": {
+            "tested": 475,
+            "kept": 22,
+            "kept_rate": 0.04631578947368421
+          },
+          "0.9": {
+            "tested": 475,
+            "kept": 0,
+            "kept_rate": 0.0
+          }
+        }
+      },
+      "jiang_closeness": {
+        "raw_score": 0.4727272727272727,
+        "retention": {
+          "0.8": {
+            "tested": 475,
+            "kept": 16,
+            "kept_rate": 0.03368421052631579
+          },
+          "0.9": {
+            "tested": 475,
+            "kept": 0,
+            "kept_rate": 0.0
+          }
+        }
+      }
+    }
+  },
+  "vance": {
+    "entity": "Vance Joy",
+    "text": "Vance Joy has released two studio albums: 'Dream Your Life Away' in 2014 and 'Nation of Two' in 2018",
+    "label": "N",
+    "fixed_scope": "test",
+    "methods": {
+      "mohri_frequency_plus_gpt_4omini_fixed4": {
+        "raw_score": 3.9,
+        "retention": {
+          "0.8": {
+            "tested": 517,
+            "kept": 317,
+            "kept_rate": 0.6131528046421664,
+            "fixed": {
+              "text": "Vance Joy has released two studio albums: 'Dream Your Life Away' in 2014 and 'Nation of Two' in 2018",
+              "label": "N",
+              "raw_score": 3.9,
+              "score": 3.901510077260248,
+              "threshold": 3.899265531983232,
+              "retained": true
+            }
+          },
+          "0.9": {
+            "tested": 517,
+            "kept": 11,
+            "kept_rate": 0.02127659574468085,
+            "fixed": {
+              "text": "Vance Joy has released two studio albums: 'Dream Your Life Away' in 2014 and 'Nation of Two' in 2018",
+              "label": "N",
+              "raw_score": 3.9,
+              "score": 3.901510077260248,
+              "threshold": 4.851133420309424,
+              "retained": false
+            }
+          }
+        }
+      },
+      "sts_large_qa_t07": {
+        "raw_score": 0.0,
+        "retention": {
+          "0.8": {
+            "tested": 517,
+            "kept": 0,
+            "kept_rate": 0.0,
+            "fixed": {
+              "text": "Vance Joy has released two studio albums: 'Dream Your Life Away' in 2014 and 'Nation of Two' in 2018",
+              "label": "N",
+              "raw_score": 0.0,
+              "score": 0.0003775193150620542,
+              "threshold": 1.0000627110666624,
+              "retained": false,
+              "max_similarities": [
+                0.6351205706596375,
+                0.6278175711631775,
+                0.6007434725761414,
+                0.6487128734588623
+              ],
+              "best_request_ids": [
+                10845,
+                10855,
+                10860,
+                10871
+              ],
+              "votes": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "0.9": {
+            "tested": 517,
+            "kept": 0,
+            "kept_rate": 0.0,
+            "fixed": {
+              "text": "Vance Joy has released two studio albums: 'Dream Your Life Away' in 2014 and 'Nation of Two' in 2018",
+              "label": "N",
+              "raw_score": 0.0,
+              "score": 0.0003775193150620542,
+              "threshold": 1.0003628057424643,
+              "retained": false,
+              "max_similarities": [
+                0.6351205706596375,
+                0.6278175711631775,
+                0.6007434725761414,
+                0.6487128734588623
+              ],
+              "best_request_ids": [
+                10845,
+                10855,
+                10860,
+                10871
+              ],
+              "votes": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "maxima": [
+          0.6351205706596375,
+          0.6278175711631775,
+          0.6007434725761414,
+          0.6487128734588623
+        ],
+        "votes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "best_auxiliary_claims": [
+          "Vance Joy's debut album, Dream Your Life Away, was released in 2014",
+          "Vance Joy's debut album is 'Dream Your Life Away'.",
+          "Vance Joy is an Australian singer-songwriter",
+          "Vance Joy released his debut album 'Dream Your Life Away' in 2014"
+        ]
+      },
+      "nli_claim_oneway": {
+        "raw_score": 0.0,
+        "retention": {
+          "0.8": {
+            "tested": 517,
+            "kept": 0,
+            "kept_rate": 0.0,
+            "fixed": {
+              "text": "Vance Joy has released two studio albums: 'Dream Your Life Away' in 2014 and 'Nation of Two' in 2018",
+              "label": "N",
+              "raw_score": 0.0,
+              "score": 0.0003775193150620542,
+              "threshold": 0.7499821200833509,
+              "retained": false
+            }
+          },
+          "0.9": {
+            "tested": 517,
+            "kept": 0,
+            "kept_rate": 0.0,
+            "fixed": {
+              "text": "Vance Joy has released two studio albums: 'Dream Your Life Away' in 2014 and 'Nation of Two' in 2018",
+              "label": "N",
+              "raw_score": 0.0,
+              "score": 0.0003775193150620542,
+              "threshold": 0.7503299036918095,
+              "retained": false
+            }
+          }
+        }
+      },
+      "jiang_closeness": {
+        "raw_score": 0.5510204081632653,
+        "retention": {
+          "0.8": {
+            "tested": 517,
+            "kept": 517,
+            "kept_rate": 1.0,
+            "fixed": {
+              "text": "Vance Joy has released two studio albums: 'Dream Your Life Away' in 2014 and 'Nation of Two' in 2018",
+              "label": "N",
+              "raw_score": 0.5510204081632653,
+              "score": 0.5513979274783273,
+              "threshold": 0.5262206945740175,
+              "retained": true
+            }
+          },
+          "0.9": {
+            "tested": 517,
+            "kept": 517,
+            "kept_rate": 1.0,
+            "fixed": {
+              "text": "Vance Joy has released two studio albums: 'Dream Your Life Away' in 2014 and 'Nation of Two' in 2018",
+              "label": "N",
+              "raw_score": 0.5510204081632653,
+              "score": 0.5513979274783273,
+              "threshold": 0.5388243442040027,
+              "retained": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "wieniawski": {
+    "entity": "Henryk Wieniawski",
+    "text": "Wieniawski began studying violin at the age of five.",
+    "label": "Y",
+    "fixed_scope": "test",
+    "methods": {
+      "mohri_frequency_plus_gpt_4omini_fixed4": {
+        "raw_score": 4.8,
+        "retention": {
+          "0.8": {
+            "tested": 472,
+            "kept": 299,
+            "kept_rate": 0.6334745762711864,
+            "fixed": {
+              "text": "Wieniawski began studying violin at the age of five.",
+              "label": "Y",
+              "raw_score": 4.8,
+              "score": 4.799163117031134,
+              "threshold": 3.899265531983232,
+              "retained": true
+            }
+          },
+          "0.9": {
+            "tested": 472,
+            "kept": 12,
+            "kept_rate": 0.025423728813559324,
+            "fixed": {
+              "text": "Wieniawski began studying violin at the age of five.",
+              "label": "Y",
+              "raw_score": 4.8,
+              "score": 4.799163117031134,
+              "threshold": 4.851133420309424,
+              "retained": false
+            }
+          }
+        }
+      },
+      "sts_large_qa_t07": {
+        "raw_score": 0.75,
+        "retention": {
+          "0.8": {
+            "tested": 472,
+            "kept": 0,
+            "kept_rate": 0.0,
+            "fixed": {
+              "text": "Wieniawski began studying violin at the age of five.",
+              "label": "Y",
+              "raw_score": 0.75,
+              "score": 0.7497907792577837,
+              "threshold": 1.0000627110666624,
+              "retained": false,
+              "max_similarities": [
+                0.7086595892906189,
+                0.7112905383110046,
+                0.6841651797294617,
+                0.7099840641021729
+              ],
+              "best_request_ids": [
+                16687,
+                16694,
+                16702,
+                16711
+              ],
+              "votes": [
+                1,
+                1,
+                0,
+                1
+              ]
+            }
+          },
+          "0.9": {
+            "tested": 472,
+            "kept": 0,
+            "kept_rate": 0.0,
+            "fixed": {
+              "text": "Wieniawski began studying violin at the age of five.",
+              "label": "Y",
+              "raw_score": 0.75,
+              "score": 0.7497907792577837,
+              "threshold": 1.0003628057424643,
+              "retained": false,
+              "max_similarities": [
+                0.7086595892906189,
+                0.7112905383110046,
+                0.6841651797294617,
+                0.7099840641021729
+              ],
+              "best_request_ids": [
+                16687,
+                16694,
+                16702,
+                16711
+              ],
+              "votes": [
+                1,
+                1,
+                0,
+                1
+              ]
+            }
+          }
+        },
+        "maxima": [
+          0.7086595892906189,
+          0.7112905383110046,
+          0.6841651797294617,
+          0.7099840641021729
+        ],
+        "votes": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "best_auxiliary_claims": [
+          "Wieniawski showed prodigious talent for the violin at a young age",
+          "Henryk Wieniawski was a Polish violinist and composer",
+          "Wieniawski showed exceptional talent on the violin from a young age.",
+          "Wieniawski studied violin at the Paris Conservatoire"
+        ]
+      },
+      "nli_claim_oneway": {
+        "raw_score": 0.0,
+        "retention": {
+          "0.8": {
+            "tested": 472,
+            "kept": 0,
+            "kept_rate": 0.0,
+            "fixed": {
+              "text": "Wieniawski began studying violin at the age of five.",
+              "label": "Y",
+              "raw_score": 0.0,
+              "score": -0.000209220742216347,
+              "threshold": 0.7499821200833509,
+              "retained": false
+            }
+          },
+          "0.9": {
+            "tested": 472,
+            "kept": 0,
+            "kept_rate": 0.0,
+            "fixed": {
+              "text": "Wieniawski began studying violin at the age of five.",
+              "label": "Y",
+              "raw_score": 0.0,
+              "score": -0.000209220742216347,
+              "threshold": 0.7503299036918095,
+              "retained": false
+            }
+          }
+        }
+      },
+      "jiang_closeness": {
+        "raw_score": 0.5454545454545454,
+        "retention": {
+          "0.8": {
+            "tested": 472,
+            "kept": 472,
+            "kept_rate": 1.0,
+            "fixed": {
+              "text": "Wieniawski began studying violin at the age of five.",
+              "label": "Y",
+              "raw_score": 0.5454545454545454,
+              "score": 0.5452453247123291,
+              "threshold": 0.5262206945740175,
+              "retained": true
+            }
+          },
+          "0.9": {
+            "tested": 472,
+            "kept": 230,
+            "kept_rate": 0.4872881355932203,
+            "fixed": {
+              "text": "Wieniawski began studying violin at the age of five.",
+              "label": "Y",
+              "raw_score": 0.5454545454545454,
+              "score": 0.5452453247123291,
+              "threshold": 0.5388243442040027,
+              "retained": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "ek": {
+    "entity": "Daniel Ek",
+    "text": "Daniel Ek co-founded Spotify in 2006",
+    "label": "Y",
+    "fixed_scope": "test",
+    "methods": {
+      "mohri_frequency_plus_gpt_4omini_fixed4": {
+        "raw_score": 4.9,
+        "retention": {
+          "0.8": {
+            "tested": 477,
+            "kept": 477,
+            "kept_rate": 1.0,
+            "fixed": {
+              "text": "Daniel Ek co-founded Spotify in 2006",
+              "label": "Y",
+              "raw_score": 4.9,
+              "score": 4.900655084145809,
+              "threshold": 3.899265531983232,
+              "retained": true
+            }
+          },
+          "0.9": {
+            "tested": 477,
+            "kept": 215,
+            "kept_rate": 0.45073375262054505,
+            "fixed": {
+              "text": "Daniel Ek co-founded Spotify in 2006",
+              "label": "Y",
+              "raw_score": 4.9,
+              "score": 4.900655084145809,
+              "threshold": 4.851133420309424,
+              "retained": true
+            }
+          }
+        }
+      },
+      "sts_large_qa_t07": {
+        "raw_score": 1.0,
+        "retention": {
+          "0.8": {
+            "tested": 477,
+            "kept": 456,
+            "kept_rate": 0.9559748427672956,
+            "fixed": {
+              "text": "Daniel Ek co-founded Spotify in 2006",
+              "label": "Y",
+              "raw_score": 1.0,
+              "score": 1.0001637710364522,
+              "threshold": 1.0000627110666624,
+              "retained": true,
+              "max_similarities": [
+                0.7797757387161255,
+                0.96230149269104,
+                0.9653235673904419,
+                0.7797757387161255
+              ],
+              "best_request_ids": [
+                16097,
+                16109,
+                16114,
+                16097
+              ],
+              "votes": [
+                1,
+                1,
+                1,
+                1
+              ]
+            }
+          },
+          "0.9": {
+            "tested": 477,
+            "kept": 90,
+            "kept_rate": 0.18867924528301888,
+            "fixed": {
+              "text": "Daniel Ek co-founded Spotify in 2006",
+              "label": "Y",
+              "raw_score": 1.0,
+              "score": 1.0001637710364522,
+              "threshold": 1.0003628057424643,
+              "retained": false,
+              "max_similarities": [
+                0.7797757387161255,
+                0.96230149269104,
+                0.9653235673904419,
+                0.7797757387161255
+              ],
+              "best_request_ids": [
+                16097,
+                16109,
+                16114,
+                16097
+              ],
+              "votes": [
+                1,
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        "maxima": [
+          0.7797757387161255,
+          0.96230149269104,
+          0.9653235673904419,
+          0.7797757387161255
+        ],
+        "votes": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "best_auxiliary_claims": [
+          "Daniel Ek is the co-founder and CEO of Spotify",
+          "Daniel Ek launched Spotify in 2006",
+          "Daniel Ek founded Spotify in 2006",
+          "Daniel Ek is the co-founder and CEO of Spotify"
+        ]
+      },
+      "nli_claim_oneway": {
+        "raw_score": 0.25,
+        "retention": {
+          "0.8": {
+            "tested": 477,
+            "kept": 6,
+            "kept_rate": 0.012578616352201259,
+            "fixed": {
+              "text": "Daniel Ek co-founded Spotify in 2006",
+              "label": "Y",
+              "raw_score": 0.25,
+              "score": 0.2501637710364522,
+              "threshold": 0.7499821200833509,
+              "retained": false
+            }
+          },
+          "0.9": {
+            "tested": 477,
+            "kept": 0,
+            "kept_rate": 0.0,
+            "fixed": {
+              "text": "Daniel Ek co-founded Spotify in 2006",
+              "label": "Y",
+              "raw_score": 0.25,
+              "score": 0.2501637710364522,
+              "threshold": 0.7503299036918095,
+              "retained": false
+            }
+          }
+        }
+      },
+      "jiang_closeness": {
+        "raw_score": 0.5409836065573771,
+        "retention": {
+          "0.8": {
+            "tested": 477,
+            "kept": 477,
+            "kept_rate": 1.0,
+            "fixed": {
+              "text": "Daniel Ek co-founded Spotify in 2006",
+              "label": "Y",
+              "raw_score": 0.5409836065573771,
+              "score": 0.5411473775938292,
+              "threshold": 0.5262206945740175,
+              "retained": true
+            }
+          },
+          "0.9": {
+            "tested": 477,
+            "kept": 232,
+            "kept_rate": 0.4863731656184486,
+            "fixed": {
+              "text": "Daniel Ek co-founded Spotify in 2006",
+              "label": "Y",
+              "raw_score": 0.5409836065573771,
+              "score": 0.5411473775938292,
+              "threshold": 0.5388243442040027,
+              "retained": true
+            }
+          }
+        }
+      }
+    }
+  }
+}
