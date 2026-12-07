@@ -1,0 +1,13 @@
+{
+  "revision": "c5ac588a41495d23eb1e61d4bc37b0b0e331e20c",
+  "files": {
+    "match_raw_return.json": {
+      "url": "https://raw.githubusercontent.com/jiangjmj/Graph-based-Uncertainty/c5ac588a41495d23eb1e61d4bc37b0b0e331e20c/experiments/factscore/gpt-3.5-turbo/match_raw_return.json",
+      "sha256": "293bd168b56dd9a64966fd99ee62b0513ad40fd5d115915b180c7db2399eac76"
+    },
+    "factscore_gpt-3.5-turbo_bipartite_sc_5samples_4matches.json": {
+      "url": "https://raw.githubusercontent.com/jiangjmj/Graph-based-Uncertainty/c5ac588a41495d23eb1e61d4bc37b0b0e331e20c/experiments/factscore/gpt-3.5-turbo/factscore_gpt-3.5-turbo_bipartite_sc_5samples_4matches.json",
+      "sha256": "4fa2e7c63cb5407d1da5ca0a1d805f280b99a66e8cf8df019c601b2abf9b5c54"
+    }
+  }
+}

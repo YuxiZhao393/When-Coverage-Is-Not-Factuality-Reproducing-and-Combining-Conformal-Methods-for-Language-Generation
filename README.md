@@ -34,6 +34,8 @@ Run only one setting with `--experiment conu`, `--experiment cf`, or `--experime
 
 [Saved results → paper tables and figures](results/reference/README.md). Table numbers refer to the bundled English PDF.
 
+Saved detailed results include all raw claim scores, complete fixed-split predictions, repeated claim-retention counts and the report’s AUROC diagnostic. They support case analysis without rerunning the experiment.
+
 | Paper result | Reproduction output |
 | --- | --- |
 | Table 1: seven ConU configurations | `conu_main.csv` (28 rows: seven × two targets × two populations) |

@@ -11,3 +11,5 @@
 The research workspace previously executed pinned upstream functions for numerical parity. This standalone package extracts our existing scoring/clustering functions and provides a small portable evaluation implementation. The research-stage implementation was compared with independently frozen results, including per-claim scores. The current package writes new results directly; saved paper results are supplied for inspection, without a separate automatic verification stage. It does not execute every upstream repository in its default run.
 
 The semantic-score inputs are actual precomputed model outputs. No synthetic values substitute for reported measurements. Cache sources, the three dataset boundaries and the label policy are described in [data/README.md](../data/README.md); upstream method links and reuse/adaptation boundaries are listed above.
+
+The exact Jiang author-cache file URLs and checksums are preserved in [data/combination/sources.json](../data/combination/sources.json). The normalized 50-biography subset and the original graph participation conventions remain as described above.

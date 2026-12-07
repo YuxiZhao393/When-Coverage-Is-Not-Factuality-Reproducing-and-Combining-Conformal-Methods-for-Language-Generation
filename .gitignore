@@ -40,6 +40,4 @@ models/
 /reports/part4/*
 !/reports/part4/REPORT_zh.pdf
 
-# Detailed saved claim scores are local; reproduction regenerates them in outputs/.
-/results/reference/claim_scores.json.gz
 .ruff_cache/

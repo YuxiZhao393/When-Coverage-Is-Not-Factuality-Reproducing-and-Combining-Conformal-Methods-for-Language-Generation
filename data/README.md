@@ -34,6 +34,7 @@ All files in `combination/` belong to the Part 4 comparison on 50 biographies an
 - `partitions.json.gz`: fixed illustrative 25/25 split at index 0 and 1,000 paired 25/25 partitions for summary statistics.
 - `split.json`: development identities and fixed calibration/test identities, kept as the split record.
 - `noise.json`: fixed claim-wise tie-breaking perturbations used by all Part 4 scoring methods during calibration and filtering. CF uses the original units; the other scorers use noise/4.
+- `sources.json`: pinned author-cache URLs and original-file checksums for the Jiang responses/decompositions and graph. This records provenance and is not an input read by the scoring loop.
 - `sts_pairs.json.gz`, `sts_scores.npz`, `sts_locations.json.gz`: respectively the texts compared, their model scores, and their grouping by main claim and auxiliary response. The STS fusion uses response-wise maxima from these groups.
 - `cf_judgments.json.gz`: confidence and four support judgments for the CF/4o-mini baseline.
 - `graphs.json.gz`: original five-response support graph for Jiang closeness.
