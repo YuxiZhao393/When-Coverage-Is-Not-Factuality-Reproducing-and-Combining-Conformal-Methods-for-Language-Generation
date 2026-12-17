@@ -46,11 +46,11 @@
       "target": 0.8,
       "method": "sts_large_qa_t07",
       "cost": {
-        "scoring_seconds": 926.6649097390473,
-        "scoring_boundary": "recorded primary STS process including loading and parity checks",
+        "scoring_seconds": 664.1500205080956,
+        "scoring_boundary": "ready text-pair inputs to persisted 486 main-claim scores; includes worker launch/imports, model loading, tokenization, inference, merge and aggregation; excludes input preparation, parity checks and CP",
         "API_tokens": 0,
-        "resource": "8 allocated CPUs",
-        "scope": "19709 pairs; 50 formal + 5 dev biographies",
+        "resource": "one AMD EPYC 7763 node; 32 CPUs (8 processes x 4 threads)",
+        "scope": "18029 pairs; 50 formal biographies; one complete run",
         "marker": "",
         "calibration_filtering_components_seconds": {
           "r_score": 0.0002923831343650818,
@@ -59,7 +59,8 @@
         },
         "calibration_filtering_seconds": 1.2810402028262615,
         "calibration_filtering_scope": "both targets together; 1000 splits x 2 = 2000 evaluations",
-        "calibration_filtering_is_sum_of_separate_medians": true
+        "calibration_filtering_is_sum_of_separate_medians": true,
+        "timing_source": "results/reference/resources/fair_cpu32_summary.json"
       },
       "quality": {
         "all_correct_rate_mean": 0.80736,
@@ -88,12 +89,12 @@
       "target": 0.8,
       "method": "nli_claim_oneway",
       "cost": {
-        "scoring_seconds": 823.0,
-        "scoring_boundary": "shared NLI probability step for main and selected appendix methods",
+        "scoring_seconds": 454.7680718731135,
+        "scoring_boundary": "ready text-pair inputs to persisted 486 main-claim scores; includes worker launch/imports, model loading, tokenization, inference, merge and aggregation; excludes input preparation, parity checks and CP",
         "API_tokens": 0,
-        "resource": "16 allocated CPUs on four nodes",
-        "scope": "41150 pairs; 50 formal + 5 dev biographies",
-        "marker": "*",
+        "resource": "one AMD EPYC 7763 node; 32 CPUs (8 processes x 4 threads)",
+        "scope": "18029 pairs; 50 formal biographies; one complete run",
+        "marker": "",
         "calibration_filtering_components_seconds": {
           "r_score": 0.0002834834158420563,
           "calibration": 0.009758235886693,
@@ -101,7 +102,8 @@
         },
         "calibration_filtering_seconds": 1.291881162673235,
         "calibration_filtering_scope": "both targets together; 1000 splits x 2 = 2000 evaluations",
-        "calibration_filtering_is_sum_of_separate_medians": true
+        "calibration_filtering_is_sum_of_separate_medians": true,
+        "timing_source": "results/reference/resources/fair_cpu32_summary.json"
       },
       "quality": {
         "all_correct_rate_mean": 0.8118,
@@ -224,11 +226,11 @@
       "target": 0.9,
       "method": "sts_large_qa_t07",
       "cost": {
-        "scoring_seconds": 926.6649097390473,
-        "scoring_boundary": "recorded primary STS process including loading and parity checks",
+        "scoring_seconds": 664.1500205080956,
+        "scoring_boundary": "ready text-pair inputs to persisted 486 main-claim scores; includes worker launch/imports, model loading, tokenization, inference, merge and aggregation; excludes input preparation, parity checks and CP",
         "API_tokens": 0,
-        "resource": "8 allocated CPUs",
-        "scope": "19709 pairs; 50 formal + 5 dev biographies",
+        "resource": "one AMD EPYC 7763 node; 32 CPUs (8 processes x 4 threads)",
+        "scope": "18029 pairs; 50 formal biographies; one complete run",
         "marker": "",
         "calibration_filtering_components_seconds": {
           "r_score": 0.0002923831343650818,
@@ -237,7 +239,8 @@
         },
         "calibration_filtering_seconds": 1.2810402028262615,
         "calibration_filtering_scope": "both targets together; 1000 splits x 2 = 2000 evaluations",
-        "calibration_filtering_is_sum_of_separate_medians": true
+        "calibration_filtering_is_sum_of_separate_medians": true,
+        "timing_source": "results/reference/resources/fair_cpu32_summary.json"
       },
       "quality": {
         "all_correct_rate_mean": 0.92244,
@@ -266,12 +269,12 @@
       "target": 0.9,
       "method": "nli_claim_oneway",
       "cost": {
-        "scoring_seconds": 823.0,
-        "scoring_boundary": "shared NLI probability step for main and selected appendix methods",
+        "scoring_seconds": 454.7680718731135,
+        "scoring_boundary": "ready text-pair inputs to persisted 486 main-claim scores; includes worker launch/imports, model loading, tokenization, inference, merge and aggregation; excludes input preparation, parity checks and CP",
         "API_tokens": 0,
-        "resource": "16 allocated CPUs on four nodes",
-        "scope": "41150 pairs; 50 formal + 5 dev biographies",
-        "marker": "*",
+        "resource": "one AMD EPYC 7763 node; 32 CPUs (8 processes x 4 threads)",
+        "scope": "18029 pairs; 50 formal biographies; one complete run",
+        "marker": "",
         "calibration_filtering_components_seconds": {
           "r_score": 0.0002834834158420563,
           "calibration": 0.009758235886693,
@@ -279,7 +282,8 @@
         },
         "calibration_filtering_seconds": 1.291881162673235,
         "calibration_filtering_scope": "both targets together; 1000 splits x 2 = 2000 evaluations",
-        "calibration_filtering_is_sum_of_separate_medians": true
+        "calibration_filtering_is_sum_of_separate_medians": true,
+        "timing_source": "results/reference/resources/fair_cpu32_summary.json"
       },
       "quality": {
         "all_correct_rate_mean": 0.92416,
@@ -360,5 +364,6 @@
   "scoring_shared_between_targets": true,
   "cost_columns_ranked": false,
   "scoring_costs_have_distinct_hardware_and_service_boundaries": true,
-  "calibration_filtering_total_covers_both_targets": true
+  "calibration_filtering_total_covers_both_targets": true,
+  "local_STS_and_NLI_have_matched_scopes_and_hardware": true
 }

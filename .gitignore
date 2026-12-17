@@ -31,24 +31,8 @@ models/
 /paper/*
 !/paper/paper.pdf
 
-# Publish final Markdown reports and the figures/evidence they reference.
-# Keep local PDF snapshots outside the publication list.
-/reports/*
-!/reports/part1_part3/
-!/reports/part4/
-/reports/part1_part3/*
-!/reports/part1_part3/REPORT_zh.md
-!/reports/part1_part3/figures/
-/reports/part1_part3/figures/*
-!/reports/part1_part3/figures/*.png
-/reports/part4/*
-!/reports/part4/REPORT_zh.md
-!/reports/part4/figures/
-/reports/part4/figures/*
-!/reports/part4/figures/*.png
-!/reports/part4/evidence/
-/reports/part4/evidence/*
-!/reports/part4/evidence/label_usage_check.json
-!/reports/part4/evidence/editorial_protocol.json
+# Reports remain local and are excluded from the submission repository.
+/reports/
+/report/
 
 .ruff_cache/

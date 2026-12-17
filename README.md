@@ -5,7 +5,7 @@
 Yuxi Zhao*, Yangyixuan Zheng*, Yifei Song* · HKUST(GZ)
 \* Equal contribution.
 
-[Paper](paper/paper.pdf) · [Part 1–3 final report (中文)](reports/part1_part3/REPORT_zh.md) · [Part 4 final report (中文)](reports/part4/REPORT_zh.md) · [Protocols](docs/PROTOCOLS.md) · [Data and sources](data/README.md)
+[Paper](paper/paper.pdf) · [Protocols](docs/PROTOCOLS.md) · [Data and sources](data/README.md)
 
 ConU asks whether an answer set contains **at least one acceptable answer**. Conformal Factuality asks whether **every retained claim is acceptable**. We reproduce their available computational cores, study reliability targets and calibration size, and transfer semantic response comparison into claim filtering.
 
@@ -34,7 +34,7 @@ Run only one setting with `--experiment conu`, `--experiment cf`, or `--experime
 
 [Saved results → paper tables and figures](results/reference/README.md). Table numbers refer to the bundled English PDF.
 
-Saved detailed results include all raw claim scores, complete fixed-split predictions, repeated claim-retention counts and the report’s AUROC diagnostic. They support case analysis without rerunning the experiment.
+Saved detailed results include all raw claim scores, complete fixed-split predictions, repeated claim-retention counts and the supplementary claim-ranking diagnostic. They support case analysis without rerunning the experiment.
 
 | Paper result | Reproduction output |
 | --- | --- |
@@ -71,13 +71,10 @@ src/conformal_study/   scientific scoring, calibration, evaluation, CLI and plot
 configs/              frozen paper protocol
 data/                 compact raw signals, responses, splits, labels and provenance
 results/reference/    saved paper results, table/figure map and resource records
-reports/              final Markdown reports with referenced figures and evidence
 paper/                English paper
 scripts/              optional new STS/NLI scoring
 docs/                 scientific protocols and method attribution
 ```
-
-The final reports preserve research explanations, including some historical diagnostics outside the seven retained ConU configurations in the default release. Workspace references and historical commands inside those reports are archival; use the commands in this README for this standalone release.
 
 ## Scope and attribution
 

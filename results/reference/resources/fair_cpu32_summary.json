@@ -1,0 +1,57 @@
+{
+  "all_passed": true,
+  "formal_biographies": 50,
+  "main_claims": 486,
+  "pair_count_per_method": 18029,
+  "resources": {
+    "nodes": 1,
+    "total_CPUs": 32,
+    "processes": 8,
+    "threads_per_process": 4,
+    "batch_size": 24,
+    "dtype": "float32",
+    "GPU": 0,
+    "host": "cpu3-19",
+    "cpu_model": "AMD EPYC 7763 64-Core Processor"
+  },
+  "scope": "ready text-pair inputs to persisted 486 main-claim scores; includes worker launch/imports, model loading, tokenization, inference, merge and aggregation; excludes input preparation, parity checks and CP",
+  "samples": [
+    {
+      "method": "sts",
+      "repetition": 0,
+      "scoring_seconds": 664.1500205080956,
+      "worker_stage_seconds": 664.1293311286718,
+      "max_worker_model_stage_seconds": 654.0070145912468,
+      "max_sts_probability_error": 2.378225326538086e-05,
+      "all_pair_decisions_identical": true,
+      "all_486_claim_scores_identical": true,
+      "host": "cpu3-19",
+      "cpu_model": "AMD EPYC 7763 64-Core Processor"
+    },
+    {
+      "method": "nli",
+      "repetition": 0,
+      "scoring_seconds": 454.7680718731135,
+      "worker_stage_seconds": 454.7504301406443,
+      "max_worker_model_stage_seconds": 451.0500870253891,
+      "max_sts_probability_error": null,
+      "all_pair_decisions_identical": true,
+      "all_486_claim_scores_identical": true,
+      "host": "cpu3-19",
+      "cpu_model": "AMD EPYC 7763 64-Core Processor"
+    }
+  ],
+  "methods": {
+    "sts": {
+      "scoring_seconds": 664.1500205080956,
+      "runs": 1
+    },
+    "nli": {
+      "scoring_seconds": 454.7680718731135,
+      "runs": 1
+    }
+  },
+  "new_API_requests": 0,
+  "original_scientific_caches_overwritten": false,
+  "job_id": "14440317"
+}
