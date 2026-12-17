@@ -13,3 +13,5 @@ The research workspace previously executed pinned upstream functions for numeric
 The semantic-score inputs are actual precomputed model outputs. No synthetic values substitute for reported measurements. Cache sources, the three dataset boundaries and the label policy are described in [data/README.md](../data/README.md); upstream method links and reuse/adaptation boundaries are listed above.
 
 The exact Jiang author-cache file URLs and checksums are preserved in [data/combination/sources.json](../data/combination/sources.json). The normalized 50-biography subset and the original graph participation conventions remain as described above.
+
+The optional [signal generation commands](REGENERATING_SIGNALS.md) restore the study's input preparation and scoring stages. Their CF support wording follows the pinned author source, while confidence scoring retains the fixed-claim adaptation used in the 4o-mini experiment. Jiang decomposition parsing follows the author cache format. Full author repositories are not required for these portable commands.

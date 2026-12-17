@@ -72,7 +72,7 @@ configs/              frozen paper protocol
 data/                 compact raw signals, responses, splits, labels and provenance
 results/reference/    saved paper results, table/figure map and resource records
 paper/                English paper
-scripts/              optional new STS/NLI scoring
+scripts/              input preparation and optional STS/NLI/CF scoring
 docs/                 scientific protocols and method attribution
 ```
 
@@ -88,6 +88,8 @@ The MIT license covers our release code. Third-party text/data and model outputs
 
 For this course study use `CITATION.cff`; please also cite the original ConU, Conformal Factuality and Jiang papers when using their components. This project does not claim a new conformal theorem or a previously published conference acceptance.
 
-## Optional new matcher inference
+## Optional scoring from text
 
-The source for explicit new STS/NLI forward passes is `scripts/score_pairs.py`. It is separate from cached reproduction. Install optional dependencies with `python -m pip install -e '.[inference]'`; inspect arguments with `python scripts/score_pairs.py --help`. A model identifier may download weights; a local model path avoids that. The script writes to a new output directory and never overwrites published signals. New package/device versions can change floating-point scores, so a fresh scoring run does not promise the frozen results bit for bit. No fresh API scoring or generation is required or silently performed by this release.
+[Regenerating scoring signals](docs/REGENERATING_SIGNALS.md) documents the optional upstream stages. The commented scripts prepare the author-cache subsets and pair indices, run Part 1 or Part 4 STS/NLI, and score the fixed Part 4 claims with CF / 4o-mini. New signals can feed directly into the existing calibration and evaluation through --root.
+
+Begin with `python scripts/prepare_data.py --output outputs/rescored`. Optional model inference uses `python -m pip install -e '.[inference]'`. CF scoring uses the standard-library API client and reads AIGC_API_KEY from the environment. Its --plan-only mode exports the actual prompts without network requests. The default cached reproduction remains unchanged.

@@ -7,10 +7,63 @@ New framework/device versions can change floating-point values and decisions.
 import argparse
 import hashlib
 import json
-from pathlib import Path
 import time
+from pathlib import Path
+
 import numpy as np
+
 from conformal_study.io import ROOT, read, save
+
+
+def conu_pairs(rows, kind):
+    """生成短回答 QA 的去重输入，返回 (问题, 文本A, 文本B) 列表。
+
+    rows 来自 conu/responses。STS 只比较上三角并补参考比较，NLI 计算两个方向。
+    """
+    pairs = {}
+    for row in rows:
+        q, answers = row["question"], row["sampled"]
+        for i, a in enumerate(answers):
+            for b in answers[i + 1 :]:
+                pairs[q, a, b] = None
+                if kind == "nli":
+                    pairs[q, b, a] = None
+            if kind == "sts":
+                # 正确性代理单独计算，参考答案放在前面。
+                pairs[q, row["answer"], a] = None
+    return list(pairs)
+
+
+def conu_matrices(rows, kind, pairs, values):
+    """把配对分数还原成题数×10×10矩阵和题数×10的参考分数。
+
+    values 在 STS 时为一维分数，在 NLI 时为按 C/N/E 排列的三列概率。
+    重复文本共享推理结果，保留各自的采样位置。对角关系按原协议设为1。
+    """
+    sts = kind == "sts"
+    lookup = dict(zip(pairs, values if sts else values.argmax(1), strict=True))
+    size = len(rows[0]["sampled"])
+    matrix = np.stack([np.eye(size, dtype=float if sts else bool) for _ in rows])
+    entailment = matrix.copy() if not sts else None
+    references = []
+    for n, row in enumerate(rows):
+        q, answers = row["question"], row["sampled"]
+        if sts:
+            references.append([lookup[q, row["answer"], a] for a in answers])
+        for i, a in enumerate(answers):
+            for j in range(i + 1, size):
+                b = answers[j]
+                forward = lookup[q, a, b]
+                if sts:
+                    matrix[n, i, j] = matrix[n, j, i] = forward
+                else:
+                    reverse = lookup[q, b, a]
+                    # SAR 允许中性，AP-NLI 需要两个方向都为蕴含。
+                    matrix[n, i, j] = matrix[n, j, i] = forward != 0 and reverse != 0
+                    entailment[n, i, j] = entailment[n, j, i] = forward == reverse == 2
+    if sts:
+        return dict(sts=matrix, reference=np.asarray(references))
+    return dict(noncontradiction=matrix, entailment=entailment)
 
 
 def main():
@@ -32,19 +85,43 @@ def main():
         type=int,
         help="Optional small inference probe; not a complete reproduction",
     )
-    parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument(
+        "--conu",
+        action="store_true",
+        help="Score the Part 1 QA pools instead of Part 4",
+    )
+    parser.add_argument(
+        "--output",
+        type=Path,
+        required=True,
+        help="Prepared root or standalone probe directory",
+    )
     args = parser.parse_args()
     if args.limit is not None and args.limit < 1:
         parser.error("--limit must be positive")
-    base = ROOT / "data/combination"
+    prepared = (args.output / "data/combination/responses.json.gz").is_file()
+    root = args.output if prepared else ROOT
+    base = root / "data" / ("conu" if args.conu else "combination")
+    if args.conu:
+        rows = read(base / "responses.json.gz")
+        source = conu_pairs(rows, args.kind)
+    else:
+        source = read(base / f"{args.kind}_pairs.json.gz")
+    selected = source[: args.limit]
+    inputs = (
+        [(q + " " + a, q + " " + b) for q, a, b in selected]
+        if args.conu or args.kind == "sts"
+        else selected
+    )
     start = time.perf_counter()
     if args.kind == "sts":
         from sentence_transformers import CrossEncoder
 
-        model_id = args.model or "cross-encoder/stsb-roberta-large"
-        source = read(base / "sts_pairs.json.gz")
-        selected = source[: args.limit] if args.limit else source
-        inputs = [(q + " " + c, q + " " + a) for q, c, a in selected]
+        model_id = args.model or (
+            "cross-encoder/stsb-distilroberta-base"
+            if args.conu
+            else "cross-encoder/stsb-roberta-large"
+        )
         model = CrossEncoder(model_id, num_labels=1, device=args.device)
         values = np.asarray(
             model.predict(inputs, batch_size=32, show_progress_bar=True)
@@ -55,8 +132,6 @@ def main():
         from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
         model_id = args.model or "microsoft/deberta-large-mnli"
-        source = read(base / "nli_pairs.json.gz")
-        selected = source[: args.limit] if args.limit else source
         tokenizer = AutoTokenizer.from_pretrained(model_id)
         model = (
             AutoModelForSequenceClassification.from_pretrained(model_id)
@@ -79,10 +154,14 @@ def main():
         chunks = []
         with torch.inference_mode():
             for offset in range(0, len(selected), 24):
-                batch = selected[offset : offset + 24]
+                batch = inputs[offset : offset + 24]
+                # Part 1 沿用 SAR 的字面量分隔符。Part 4 用 tokenizer 的双文本接口。
+                first, second = zip(*batch)
+                if args.conu:
+                    first, second = [a + " [SEP] " + b for a, b in batch], None
                 encoded = tokenizer(
-                    [p[0] for p in batch],
-                    [p[1] for p in batch],
+                    list(first),
+                    list(second) if second is not None else None,
                     padding=True,
                     truncation=True,
                     max_length=512,
@@ -98,9 +177,30 @@ def main():
     if not np.isfinite(values).all():
         raise ValueError("Nonfinite model output")
     args.output.mkdir(parents=True, exist_ok=True)
-    np.savez_compressed(args.output / (args.kind + "_signals.npz"), **{field: values})
+    tag = ("conu_" if args.conu else "combination_") + args.kind
+    # 只有完整前向才能替换工作副本中的信号。小样本检查单独保存。
+    if prepared and args.limit is None:
+        if args.conu:
+            path = base / "semantic_signals.npz"
+            with np.load(path, allow_pickle=False) as original:
+                signals = dict(original)
+            signals.update(conu_matrices(rows, args.kind, source, values))
+        else:
+            path = base / f"{args.kind}_{field}.npz"
+            signals = {field: values}
+        temporary = path.with_suffix(".tmp.npz")
+        np.savez_compressed(temporary, **signals)
+        temporary.replace(path)
+    else:
+        name = tag if prepared or args.conu else args.kind
+        np.savez_compressed(args.output / (name + "_signals.npz"), **{field: values})
     save(
-        args.output / "metadata.json",
+        args.output
+        / (
+            tag + ("_probe" if args.limit else "") + "_metadata.json"
+            if prepared or args.conu
+            else "metadata.json"
+        ),
         dict(
             kind=args.kind,
             model=model_id,
